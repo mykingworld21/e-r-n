@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EMIL - Risks &amp; News</title>
+<style>
+:root{--bg:#f4f6f9;--card:#fff;--ink:#1b2430;--mute:#5d6b7c;--line:#e3e8ef;--brand:#7a1f2b;--brand2:#a3343f;
+--crit:#c62828;--high:#ef6c00;--med:#f2b705;--low:#2e7d32;--good:#2e7d32;--bad:#c62828;--warn:#b26a00}
+@media (prefers-color-scheme:dark){:root{--bg:#11151b;--card:#1a2029;--ink:#e8edf3;--mute:#9aa7b6;--line:#2a3340}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--brand);color:#fff;padding:12px 16px 10px}
+header h1{margin:0;font-size:18px;letter-spacing:.2px}
+header .sub{font-size:12px;opacity:.9;display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:2px}
+.pill{display:inline-block;padding:1px 8px;border-radius:10px;font-size:11px;font-weight:600}
+.on{background:#d7f5dc;color:#145a22}.off{background:#ffe1b3;color:#6b3d00}
+#refresh{margin-left:auto;background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:14px;padding:3px 10px;font-size:12px}
+main{padding:12px 12px 84px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);z-index:6;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;border:0;background:none;color:var(--mute);padding:8px 2px 9px;font-size:11px}
+nav button b{display:block;font-size:19px;line-height:1.1}
+nav button.act{color:var(--brand);font-weight:700}
+@media (prefers-color-scheme:dark){nav button.act{color:#ff8f9a}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+h2{font-size:16px;margin:4px 0 10px}h3{font-size:14px;margin:12px 0 6px}
+.mute{color:var(--mute);font-size:13px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kpi{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--mute);border-radius:10px;padding:10px}
+.kpi.good{border-left-color:var(--good)}.kpi.bad{border-left-color:var(--bad)}.kpi.warn{border-left-color:var(--warn)}
+.kpi .v{font-size:19px;font-weight:700}.kpi .l{font-size:12.5px;font-weight:600}.kpi .n{font-size:11px;color:var(--mute)}
+.headline{border-left:4px solid var(--brand);font-weight:500}
+.wn{border-left:3px solid var(--brand2);padding:2px 0 2px 10px;margin:10px 0}
+.wn .d{font-size:11px;color:var(--mute)}.wn .t{font-weight:600}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:5px 12px;font-size:13px}
+.chip.act{background:var(--brand);border-color:var(--brand);color:#fff}
+input[type=search]{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:14px;margin-bottom:8px}
+.risk{cursor:pointer}
+.rhead{display:flex;gap:10px;align-items:flex-start}
+.score{flex:none;width:44px;height:44px;border-radius:10px;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:16px;line-height:1}
+.score small{font-size:9px;font-weight:500;opacity:.9;margin-top:2px}
+.s-crit{background:var(--crit)}.s-high{background:var(--high)}.s-med{background:var(--med);color:#222}.s-low{background:var(--low)}
+.rtitle{font-weight:600}.meta{font-size:12px;color:var(--mute);margin-top:2px}
+.tr-up{color:var(--bad)}.tr-down{color:var(--good)}.tr-flat{color:var(--mute)}
+.body{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+.risk.open .body{display:block}
+.body ul{margin:4px 0 6px;padding-left:18px}.body li{margin:3px 0}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:3px}.bar i{display:block;height:100%}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px}
+a{color:#1565c0}@media (prefers-color-scheme:dark){a{color:#7db7ff}}
+.heat{display:grid;grid-template-columns:22px repeat(5,1fr);gap:3px}
+.cell{aspect-ratio:1;border-radius:6px;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:2px;padding:2px}
+.cell span{background:rgba(0,0,0,.55);color:#fff;border-radius:4px;font-size:10px;padding:1px 3px;cursor:pointer}
+.ax{font-size:10px;color:var(--mute);display:flex;align-items:center;justify-content:center}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;margin-top:8px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.catrow{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13px}.catrow .nm{width:92px}.catrow .bar{flex:1;height:10px}
+.news .src{font-size:11px;color:var(--mute)}.news .t{font-weight:600;margin:2px 0}
+.tag{display:inline-block;font-size:10.5px;padding:1px 7px;border-radius:9px;margin-right:4px;font-weight:600}
+.i-High{background:#fde0e0;color:#8e1b1b}.i-Medium{background:#fff1cc;color:#6d4c00}.i-Low{background:#e3f2e6;color:#1f5f2c}
+.e-positive{background:#e3f2e6;color:#1f5f2c}.e-negative{background:#fde0e0;color:#8e1b1b}.e-mixed,.e-neutral{background:#e7ecf3;color:#36475c}
+table{width:100%;border-collapse:collapse;font-size:12.5px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right}td:first-child,th:first-child{text-align:left}
+.empty{text-align:center;color:var(--mute);padding:30px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>EMIL - Risks &amp; News</h1>
+  <div class="sub"><span id="upd">Loading…</span><span id="status" class="pill"></span><button id="refresh" onclick="doRefresh()">⟳ Refresh</button></div>
+</header>
+<main id="view"></main>
+<nav>
+  <button data-t="dash" class="act"><b>◉</b>Dashboard</button>
+  <button data-t="risks"><b>⚠</b>Risks</button>
+  <button data-t="heat"><b>▦</b>Heat map</button>
+  <button data-t="news"><b>✉</b>Latest News</button>
+  <button data-t="more"><b>ⓘ</b>Data</button>
+</nav>
+<script>
+var D=null, TAB='dash', CAT='All', Q='', NEWSF='All', OPEN={}, ONLINE=null;
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function score(r){return r.impact*r.likelihood}
+function band(s){return s>=16?['crit','Critical']:s>=10?['high','High']:s>=5?['med','Medium']:['low','Low']}
+function fmtDate(d){try{var p=d.split('-');var m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return (+p[2])+' '+m[+p[1]-1]+' '+p[0]}catch(e){return d}}
+function trend(t){return t==='up'?'<span class="tr-up">▲ rising</span>':t==='down'?'<span class="tr-down">▼ easing</span>':'<span class="tr-flat">● stable</span>'}
+function src(k){var s=D.sources&&D.sources[k];return s?'<a href="'+esc(s[1])+'">'+esc(s[0])+'</a>':esc(k)}
+function sorted(){return D.risks.slice().sort(function(a,b){return score(b)-score(a)||b.impact-a.impact})}
+
+function riskCard(r){
+  var s=score(r),b=band(s);
+  var h='<div class="card risk'+(OPEN[r.id]?' open':'')+'" onclick="tog(\''+r.id+'\',event)"><div class="rhead"><div class="score s-'+b[0]+'">'+s+'<small>'+b[1]+'</small></div><div><div class="rtitle">'+esc(r.id)+' · '+esc(r.title)+'</div><div class="meta">'+esc(r.category)+' · '+trend(r.trend)+' · '+esc(r.horizon)+'</div></div></div>';
+  h+='<div class="body"><div>'+esc(r.summary)+'</div>';
+  h+='<div class="grid2" style="margin-top:8px"><div>Impact '+r.impact+'/5<div class="bar"><i style="width:'+r.impact*20+'%;background:var(--crit)"></i></div></div><div>Likelihood '+r.likelihood+'/5<div class="bar"><i style="width:'+r.likelihood*20+'%;background:var(--high)"></i></div></div></div>';
+  h+='<h3>Evidence</h3><ul>'+r.evidence.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>';
+  h+='<h3>Why it matters</h3><div>'+esc(r.impact_text)+'</div>';
+  h+='<h3>Recommended management actions</h3><ul>'+r.actions.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>';
+  if(r.kri&&r.kri.length)h+='<h3>Indicators to watch</h3><ul>'+r.kri.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>';
+  h+='<div class="meta">Suggested owner: '+esc(r.owner)+'</div>';
+  h+='<h3>Sources</h3><ul>'+r.sources.map(function(k){return'<li>'+src(k)+'</li>'}).join('')+'</ul>';
+  var rel=(D.news||[]).filter(function(n){return n.risk===r.id});
+  if(rel.length)h+='<h3>Related news</h3><ul>'+rel.map(function(n){return'<li><a href="'+esc(n.url)+'">'+esc(n.title)+'</a> <span class="mute">('+fmtDate(n.date)+')</span></li>'}).join('')+'</ul>';
+  return h+'</div></div>';
+}
+function tog(id,e){if(e&&e.target.tagName==='A')return;OPEN[id]=!OPEN[id];render()}
+
+function vDash(){
+  var h='<div class="card headline">'+esc(D.headline)+'</div><div class="kpis">';
+  D.kpis.forEach(function(k){h+='<div class="kpi '+esc(k.tone)+'"><div class="v">'+esc(k.value)+'</div><div class="l">'+esc(k.label)+'</div><div class="n">'+esc(k.note)+'</div></div>'});
+  h+='</div><div class="card" style="margin-top:12px"><h2>What\'s new</h2>';
+  D.whatsnew.slice(0,6).forEach(function(w){h+='<div class="wn"><div class="d">'+fmtDate(w.date)+'</div><div class="t">'+esc(w.title)+'</div><div class="mute">'+esc(w.text)+'</div></div>'});
+  h+='</div><div class="card"><h2>Top 5 risks for management</h2>';
+  sorted().slice(0,5).forEach(function(r){var s=score(r),b=band(s);h+='<div class="rhead" style="margin:8px 0;cursor:pointer" onclick="go(\'risks\',\''+r.id+'\')"><div class="score s-'+b[0]+'" style="width:36px;height:36px;font-size:14px">'+s+'</div><div><div class="rtitle">'+esc(r.title)+'</div><div class="meta">'+esc(r.category)+' · '+trend(r.trend)+'</div></div></div>'});
+  h+='</div>';
+  var cnt={crit:0,high:0,med:0,low:0};D.risks.forEach(function(r){cnt[band(score(r))[0]]++});
+  h+='<div class="card"><h2>Risk profile</h2><div class="legend"><span><i style="background:var(--crit)"></i>Critical '+cnt.crit+'</span><span><i style="background:var(--high)"></i>High '+cnt.high+'</span><span><i style="background:var(--med)"></i>Medium '+cnt.med+'</span><span><i style="background:var(--low)"></i>Low '+cnt.low+'</span></div><h3>Exposure by category (sum of scores)</h3>';
+  var cs={},mx=1;D.risks.forEach(function(r){cs[r.category]=(cs[r.category]||0)+score(r)});for(var k in cs)mx=Math.max(mx,cs[k]);
+  Object.keys(cs).sort(function(a,b){return cs[b]-cs[a]}).forEach(function(k){h+='<div class="catrow" onclick="CAT=\''+k+'\';go(\'risks\')"><span class="nm">'+esc(k)+'</span><div class="bar"><i style="width:'+(cs[k]/mx*100)+'%;background:var(--brand2)"></i></div><b>'+cs[k]+'</b></div>'});
+  h+='</div>';
+  if(D.positives){h+='<div class="card"><h2>Mitigating strengths</h2><ul>'+D.positives.map(function(p){return'<li>'+esc(p)+'</li>'}).join('')+'</ul></div>'}
+  return h;
+}
+function vRisks(){
+  var cats=['All'].concat(D.categories||[]);
+  var h='<input type="search" placeholder="Search risks…" value="'+esc(Q)+'" oninput="Q=this.value;renderList()"><div class="chips">'+cats.map(function(c){return'<button class="chip'+(c===CAT?' act':'')+'" onclick="CAT=\''+c+'\';render()">'+esc(c)+'</button>'}).join('')+'</div><div class="mute" style="margin-bottom:8px">Score = impact × likelihood (max 25). Tap a risk for evidence, actions and sources.</div><div id="rlist"></div>';
+  setTimeout(renderList,0);return h;
+}
+function renderList(){
+  var q=Q.toLowerCase();var l=sorted().filter(function(r){return(CAT==='All'||r.category===CAT)&&(!q||JSON.stringify(r).toLowerCase().indexOf(q)>=0)});
+  var el=document.getElementById('rlist');if(el)el.innerHTML=l.length?l.map(riskCard).join(''):'<div class="empty">No matching risks</div>';
+}
+function vHeat(){
+  var col=function(i,l){var s=i*l;return s>=16?'var(--crit)':s>=10?'var(--high)':s>=5?'var(--med)':'var(--low)'};
+  var h='<div class="card"><h2>Risk heat map</h2><div class="mute" style="margin-bottom:8px">Rows: impact (5 = severe). Columns: likelihood (5 = almost certain). Tap a risk ID.</div><div class="heat">';
+  for(var i=5;i>=1;i--){h+='<div class="ax">'+i+'</div>';for(var l=1;l<=5;l++){var rs=D.risks.filter(function(r){return r.impact===i&&r.likelihood===l});h+='<div class="cell" style="background:'+col(i,l)+'">'+rs.map(function(r){return'<span onclick="go(\'risks\',\''+r.id+'\')">'+r.id+'</span>'}).join('')+'</div>'}}
+  h+='<div></div>';for(var l2=1;l2<=5;l2++)h+='<div class="ax">'+l2+'</div>';
+  h+='</div><div class="legend"><span><i style="background:var(--crit)"></i>Critical ≥16</span><span><i style="background:var(--high)"></i>High 10–15</span><span><i style="background:var(--med)"></i>Medium 5–9</span><span><i style="background:var(--low)"></i>Low &lt;5</span></div></div>';
+  h+='<div class="card"><h2>Risk register</h2><table><tr><th>Risk</th><th>I</th><th>L</th><th>Score</th><th>Trend</th></tr>'+sorted().map(function(r){return'<tr onclick="go(\'risks\',\''+r.id+'\')"><td>'+r.id+' '+esc(r.title.split(':')[0])+'</td><td>'+r.impact+'</td><td>'+r.likelihood+'</td><td><b>'+score(r)+'</b></td><td>'+(r.trend==='up'?'▲':r.trend==='down'?'▼':'●')+'</td></tr>'}).join('')+'</table></div>';
+  if(D.financials){h+='<div class="card"><h2>Key financials</h2><table>'+D.financials.rows.map(function(r,i){return'<tr>'+r.map(function(c){return i?'<td>'+esc(c)+'</td>':'<th>'+esc(c)+'</th>'}).join('')+'</tr>'}).join('')+'</table><div class="mute" style="margin-top:6px">'+esc(D.financials.note)+'</div></div>'}
+  return h;
+}
+function vNews(){
+  var fs=['All','High','Medium','Low'];
+  var h='<div class="chips">'+fs.map(function(f){return'<button class="chip'+(f===NEWSF?' act':'')+'" onclick="NEWSF=\''+f+'\';render()">'+(f==='All'?'All impact':f+' impact')+'</button>'}).join('')+'</div>';
+  var l=(D.news||[]).slice().sort(function(a,b){return a.date<b.date?1:-1}).filter(function(n){return NEWSF==='All'||n.impact===NEWSF});
+  if(!l.length)return h+'<div class="empty">No news</div>';
+  l.forEach(function(n){h+='<div class="card news"><div class="src">'+fmtDate(n.date)+' · '+esc(n.source)+'</div><div class="t"><a href="'+esc(n.url)+'">'+esc(n.title)+'</a></div><div style="margin:4px 0"><span class="tag i-'+esc(n.impact)+'">'+esc(n.impact)+' impact</span><span class="tag e-'+esc(n.effect)+'">'+esc(n.effect)+'</span>'+(n.risk?'<span class="tag e-neutral" onclick="go(\'risks\',\''+n.risk+'\')">'+esc(n.risk)+' ›</span>':'')+'</div><div class="mute">'+esc(n.why)+'</div></div>'});
+  return h+'<div class="mute" style="text-align:center">News is scanned every morning and added here.</div>';
+}
+function vMore(){
+  var h='<div class="card"><h2>About this data</h2><div>'+esc(D.company)+'</div><div class="mute">Updated on '+fmtDate(D.updated)+(D.updatedNote?' · '+esc(D.updatedNote):'')+'</div><p class="mute">Built from public sources only (rating reports, court records, company and group disclosures, news). Scores are analytical judgments, not company statements. Verify before acting.</p><p class="mute">The app downloads fresh data each time it opens and keeps the last download for offline use.</p></div>';
+  h+='<div class="card"><h2>All what\'s new</h2>'+D.whatsnew.map(function(w){return'<div class="wn"><div class="d">'+fmtDate(w.date)+'</div><div class="t">'+esc(w.title)+'</div><div class="mute">'+esc(w.text)+'</div></div>'}).join('')+'</div>';
+  h+='<div class="card"><h2>Sources</h2><ul>'+Object.keys(D.sources).map(function(k){return'<li>'+src(k)+'</li>'}).join('')+'</ul></div>';
+  return h;
+}
+function go(t,id){TAB=t;if(id){OPEN[id]=true;CAT='All';Q=''}render();if(id)setTimeout(function(){var all=document.querySelectorAll('.risk');for(var i=0;i<all.length;i++)if(all[i].innerHTML.indexOf(id+' · ')>=0){all[i].scrollIntoView({behavior:'smooth',block:'start'});break}},50);else window.scrollTo(0,0)}
+function render(){
+  if(!D){document.getElementById('view').innerHTML='<div class="empty">Loading…</div>';return}
+  document.querySelectorAll('nav button').forEach(function(b){b.classList.toggle('act',b.dataset.t===TAB)});
+  var v={dash:vDash,risks:vRisks,heat:vHeat,news:vNews,more:vMore}[TAB]();
+  document.getElementById('view').innerHTML=v;
+  document.getElementById('upd').textContent='Updated on '+fmtDate(D.updated);
+}
+function setStatus(on,msg){var s=document.getElementById('status');s.className='pill '+(on?'on':'off');s.textContent=msg}
+// Called by the Android app
+function loadData(json,origin){try{var d=typeof json==='string'?JSON.parse(json):json;if(!d||!d.risks)return;D=d;render();
+  if(origin==='online')setStatus(true,'Live · just synced');else if(origin==='cache')setStatus(false,'Offline · last download');else if(origin==='bundled')setStatus(false,'Offline · built-in copy');}catch(e){}}
+function syncFailed(){var s=document.getElementById('status');if(s.textContent.indexOf('Live')<0)setStatus(false,(s.textContent.indexOf('built-in')>=0?'Offline · built-in copy':'Offline · last download'))}
+function doRefresh(){setStatus(false,'Syncing…');if(window.Android)Android.refresh();else boot()}
+document.querySelectorAll('nav button').forEach(function(b){b.onclick=function(){go(b.dataset.t)}});
+function boot(){
+  if(window.Android){loadData(Android.getCached(),Android.getCachedOrigin());setStatus(false,'Syncing…');Android.refresh();}
+  else{fetch('https://raw.githubusercontent.com/mykingworld21/e-r-n/main/data.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){loadData(d,'online')}).catch(function(){fetch('data.json').then(function(r){return r.json()}).then(function(d){loadData(d,'bundled')})})}
+}
+render();boot();
+</script>
+</body>
+</html>
