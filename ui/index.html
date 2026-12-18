@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="emil-ui-version" content="2">
+<meta name="emil-min-shell" content="2">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>EMIL - Risks &amp; News</title>
 <style>
@@ -146,7 +148,7 @@ function vNews(){
   return h+'<div class="mute" style="text-align:center">News is scanned every morning and added here.</div>';
 }
 function vMore(){
-  var h='<div class="card"><h2>About this data</h2><div>'+esc(D.company)+'</div><div class="mute">Updated on '+fmtDate(D.updated)+(D.updatedNote?' · '+esc(D.updatedNote):'')+'</div><p class="mute">Built from public sources only (rating reports, court records, company and group disclosures, news). Scores are analytical judgments, not company statements. Verify before acting.</p><p class="mute">The app downloads fresh data each time it opens and keeps the last download for offline use.</p></div>';
+  var h='<div class="card"><h2>About this data</h2><div>'+esc(D.company)+'</div><div class="mute">Updated on '+fmtDate(D.updated)+(D.updatedNote?' · '+esc(D.updatedNote):'')+'</div><p class="mute">Built from public sources only (rating reports, court records, company and group disclosures, news). Scores are analytical judgments, not company statements. Verify before acting.</p><p class="mute">The app downloads fresh data and screen layout each time it opens and keeps the last download for offline use.</p><p class="mute">Layout v'+(document.querySelector('meta[name=emil-ui-version]')||{}).content+(window.Android&&Android.shellVersion?' · App v'+Android.shellVersion():'')+'</p></div>';
   h+='<div class="card"><h2>All what\'s new</h2>'+D.whatsnew.map(function(w){return'<div class="wn"><div class="d">'+fmtDate(w.date)+'</div><div class="t">'+esc(w.title)+'</div><div class="mute">'+esc(w.text)+'</div></div>'}).join('')+'</div>';
   h+='<div class="card"><h2>Sources</h2><ul>'+Object.keys(D.sources).map(function(k){return'<li>'+src(k)+'</li>'}).join('')+'</ul></div>';
   return h;
@@ -174,3 +176,4 @@ render();boot();
 </script>
 </body>
 </html>
+<!--EMIL-UI-END-->

@@ -8,6 +8,7 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.webkit.JavascriptInterface;
+import android.webkit.ValueCallback;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
@@ -15,25 +16,28 @@ import android.webkit.WebViewClient;
 
 import org.json.JSONObject;
 
-import java.io.ByteArrayOutputStream;
-import java.io.File;
-import java.io.FileOutputStream;
-import java.io.InputStream;
-import java.net.HttpURLConnection;
-import java.net.URL;
 import java.nio.charset.StandardCharsets;
 
+/**
+ * Thin shell: shows the screen layout and data downloaded from GitHub, so both update without reinstalling.
+ * Order of preference for each: last good download (cache) -> copy built into the APK.
+ */
 public class MainActivity extends Activity {
-    static final String DATA_URL = "https://raw.githubusercontent.com/mykingworld21/e-r-n/main/data.json";
-    static final String CACHE = "data_cache.json";
+    static final String BASE = "https://raw.githubusercontent.com/mykingworld21/e-r-n/main/";
+    static final String UI_URL = BASE + "ui/index.html";
+    static final String DATA_URL = BASE + "data.json";
+
     private WebView web;
+    private Store store;
     private final Handler ui = new Handler(Looper.getMainLooper());
     private volatile boolean busy = false;
+    private volatile boolean uiReloaded = false;
 
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
         getWindow().setStatusBarColor(Color.parseColor("#7a1f2b"));
+        store = new Store(getFilesDir());
         web = new WebView(this);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -42,22 +46,28 @@ public class MainActivity extends Activity {
         web.addJavascriptInterface(new Bridge(), "Android");
         web.setWebViewClient(new WebViewClient() {
             @Override
-            public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
-                return openExternal(r.getUrl());
-            }
+            public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) { return openExternal(r.getUrl()); }
             @Override
             @SuppressWarnings("deprecation")
-            public boolean shouldOverrideUrlLoading(WebView v, String url) {
-                return openExternal(Uri.parse(url));
-            }
+            public boolean shouldOverrideUrlLoading(WebView v, String url) { return openExternal(Uri.parse(url)); }
         });
         setContentView(web);
-        web.loadUrl("file:///android_asset/index.html");
+        String html = store.cachedUi();
+        if (html == null) html = bundled("index.html");
+        show(html);
+    }
+
+    private void show(String html) {
+        web.loadDataWithBaseURL("https://emil-app.local/", html, "text/html", "utf-8", null);
+    }
+
+    private String bundled(String name) {
+        try { return new String(Store.readAll(getAssets().open(name)), StandardCharsets.UTF_8); } catch (Exception e) { return ""; }
     }
 
     private boolean openExternal(Uri u) {
         String sc = u.getScheme();
-        if ("http".equals(sc) || "https".equals(sc)) {
+        if (("http".equals(sc) || "https".equals(sc)) && !"emil-app.local".equals(u.getHost())) {
             try { startActivity(new Intent(Intent.ACTION_VIEW, u)); } catch (Exception ignored) {}
             return true;
         }
@@ -66,40 +76,22 @@ public class MainActivity extends Activity {
 
     @Override
     public void onBackPressed() {
-        web.evaluateJavascript("(function(){if(TAB!=='dash'){go('dash');return 1}return 0})()", new android.webkit.ValueCallback<String>() {
+        web.evaluateJavascript("(function(){try{if(TAB!=='dash'){go('dash');return 1}}catch(e){}return 0})()", new ValueCallback<String>() {
             @Override public void onReceiveValue(String v) { if (!"1".equals(v)) finish(); }
         });
     }
 
-    private File cacheFile() { return new File(getFilesDir(), CACHE); }
-
-    private static String readAll(InputStream in) throws Exception {
-        ByteArrayOutputStream bo = new ByteArrayOutputStream();
-        byte[] buf = new byte[8192];
-        int n;
-        while ((n = in.read(buf)) > 0) bo.write(buf, 0, n);
-        in.close();
-        return new String(bo.toByteArray(), StandardCharsets.UTF_8);
-    }
-
-    private static boolean valid(String s) {
-        try { return new JSONObject(s).has("risks"); } catch (Exception e) { return false; }
-    }
-
     class Bridge {
         @JavascriptInterface
-        public String getCachedOrigin() { return cacheFile().exists() ? "cache" : "bundled"; }
+        public int shellVersion() { return Store.SHELL_VERSION; }
+
+        @JavascriptInterface
+        public String getCachedOrigin() { return store.cachedData() != null ? "cache" : "bundled"; }
 
         @JavascriptInterface
         public String getCached() {
-            try {
-                File f = cacheFile();
-                if (f.exists()) {
-                    String s = readAll(new java.io.FileInputStream(f));
-                    if (valid(s)) return s;
-                }
-                return readAll(getAssets().open("data.json"));
-            } catch (Exception e) { return ""; }
+            String s = store.cachedData();
+            return s != null ? s : bundled("data.json");
         }
 
         @JavascriptInterface
@@ -107,30 +99,19 @@ public class MainActivity extends Activity {
             if (busy) return;
             busy = true;
             new Thread(new Runnable() { @Override public void run() {
-                String result = null;
-                try {
-                    HttpURLConnection c = (HttpURLConnection) new URL(DATA_URL + "?t=" + System.currentTimeMillis()).openConnection();
-                    c.setConnectTimeout(10000);
-                    c.setReadTimeout(15000);
-                    c.setUseCaches(false);
-                    c.setRequestProperty("Cache-Control", "no-cache");
-                    if (c.getResponseCode() == 200) {
-                        String s = readAll(c.getInputStream());
-                        if (valid(s)) {
-                            File tmp = new File(getFilesDir(), CACHE + ".tmp");
-                            FileOutputStream fo = new FileOutputStream(tmp);
-                            fo.write(s.getBytes(StandardCharsets.UTF_8));
-                            fo.close();
-                            tmp.renameTo(cacheFile());
-                            result = s;
-                        }
-                    }
-                    c.disconnect();
-                } catch (Exception ignored) {}
-                final String r = result;
+                final String data = store.updateData(DATA_URL);
+                final boolean dataOk = !"failed".equals(store.lastStatus);
+                final String newUi = uiReloaded ? null : store.updateUi(UI_URL);
                 ui.post(new Runnable() { @Override public void run() {
                     busy = false;
-                    if (r != null) web.evaluateJavascript("loadData(" + JSONObject.quote(r) + ",'online')", null);
+                    if (newUi != null) {
+                        uiReloaded = true;      // new layout: reload once; it reads the freshest cached data itself
+                        show(newUi);
+                        return;
+                    }
+                    uiReloaded = false;
+                    if (data != null) web.evaluateJavascript("loadData(" + JSONObject.quote(data) + ",'online')", null);
+                    else if (dataOk) web.evaluateJavascript("loadData(Android.getCached(),'online')", null);
                     else web.evaluateJavascript("syncFailed()", null);
                 }});
             }}).start();

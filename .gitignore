@@ -1,2 +1,3 @@
 app/build/
 *.jks
+app/src/main/assets/index.html

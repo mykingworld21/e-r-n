@@ -5,6 +5,7 @@ cd "$(dirname "$0")"
 SDK=${ANDROID_HOME:-/opt/android}; BT=$SDK/build-tools/35.0.0; JAR=$SDK/platforms/android-34/android.jar
 OUT=build; rm -rf $OUT; mkdir -p $OUT/res $OUT/classes $OUT/dex
 cp ../data.json src/main/assets/data.json
+cp ../ui/index.html src/main/assets/index.html
 $BT/aapt2 compile --dir src/main/res -o $OUT/res/res.zip
 $BT/aapt2 link -I $JAR --manifest src/main/AndroidManifest.xml -A src/main/assets -o $OUT/base.apk --java $OUT/gen $OUT/res/res.zip
 javac -source 11 -target 11 -nowarn -classpath $JAR -d $OUT/classes $(find src/main/java $OUT/gen -name '*.java')
