@@ -76,7 +76,7 @@ table{width:100%;border-collapse:collapse;font-size:12.5px}td,th{padding:6px 4px
   <button data-t="more"><b>ⓘ</b>Data</button>
 </nav>
 <script>
-var D=null, TAB='dash', CAT='All', Q='', NEWSF='All', OPEN={}, ONLINE=null;
+var D=null, ORIGIN='bundled', TAB='dash', CAT='All', Q='', NEWSF='All', OPEN={}, ONLINE=null;
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function score(r){return r.impact*r.likelihood}
 function band(s){return s>=16?['crit','Critical']:s>=10?['high','High']:s>=5?['med','Medium']:['low','Low']}
@@ -161,9 +161,9 @@ function render(){
 }
 function setStatus(on,msg){var s=document.getElementById('status');s.className='pill '+(on?'on':'off');s.textContent=msg}
 // Called by the Android app
-function loadData(json,origin){try{var d=typeof json==='string'?JSON.parse(json):json;if(!d||!d.risks)return;D=d;render();
+function loadData(json,origin){try{var d=typeof json==='string'?JSON.parse(json):json;if(!d||!d.risks)return;D=d;ORIGIN=origin||ORIGIN;render();
   if(origin==='online')setStatus(true,'Live · just synced');else if(origin==='cache')setStatus(false,'Offline · last download');else if(origin==='bundled')setStatus(false,'Offline · built-in copy');}catch(e){}}
-function syncFailed(){var s=document.getElementById('status');if(s.textContent.indexOf('Live')<0)setStatus(false,(s.textContent.indexOf('built-in')>=0?'Offline · built-in copy':'Offline · last download'))}
+function syncFailed(){if(ORIGIN==='online')setStatus(true,'Live · synced earlier');else setStatus(false,ORIGIN==='cache'?'Offline · last download':'Offline · built-in copy')}
 function doRefresh(){setStatus(false,'Syncing…');if(window.Android)Android.refresh();else boot()}
 document.querySelectorAll('nav button').forEach(function(b){b.onclick=function(){go(b.dataset.t)}});
 function boot(){
