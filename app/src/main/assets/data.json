@@ -2,59 +2,64 @@
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
   "updated": "2026-12-18",
-  "updatedNote": "Deep scan of public sources up to 18 Dec 2026, incl. FY2026 sustainability report",
-  "headline": "EMIL has become a thin-earning holding and coal-services company carrying a large build-out. Its coverage is below 1x, its coal projects carry land and clearance risk, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
+  "updatedNote": "Freshness audit 18 Dec 2026: every source checked for a newer version",
+  "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
       "value": "0.9x",
       "label": "Interest coverage FY26",
-      "note": "ICRA, consolidated, provisional",
+      "note": "ICRA, 31 Jul 2026",
       "tone": "bad"
     },
     {
       "value": "13.0x",
       "label": "Total debt / OPBDITA FY26",
-      "note": "ICRA, consolidated",
+      "note": "ICRA, 31 Jul 2026",
       "tone": "bad"
     },
     {
       "value": "₹4,500–5,000 cr",
       "label": "Coal MDO capex FY26–FY29",
-      "note": "CRISIL (ICRA: ~₹4,600 cr)",
+      "note": "CRISIL, 22 Jan 2026",
       "tone": "warn"
     },
     {
       "value": "₹47,621 cr",
       "label": "Listed holdings value",
-      "note": "ICRA, 31 Mar 2026",
+      "note": "ICRA, as of 31 Mar 2026",
       "tone": "good"
     },
     {
       "value": "~16%",
       "label": "Net ext. debt / listed value",
-      "note": "ICRA downgrade trigger: >25%",
+      "note": "ICRA trigger >25%; Mar 2026",
       "tone": "warn"
     },
     {
       "value": "₹1,509 cr",
       "label": "Cash & liquid investments",
-      "note": "ICRA, 31 Mar 2026",
+      "note": "ICRA, as of 31 Mar 2026",
       "tone": "good"
     },
     {
       "value": "AA- / A1+",
       "label": "CRISIL rating (Stable)",
-      "note": "Reaffirmed 22 Jan 2026",
+      "note": "22 Jan 2026; ICRA & CARE A1+",
       "tone": "good"
     },
     {
-      "value": "₹-332 cr",
-      "label": "Novel Jewels loss, 9M FY26",
-      "note": "ICRA, standalone",
+      "value": "₹-387 cr",
+      "label": "Novel Jewels loss FY26",
+      "note": "ICRA, 12 Oct 2026",
       "tone": "bad"
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-18",
+      "title": "Full freshness check of every source",
+      "text": "Replaced older data with the newest found: Novel Jewels (ICRA 12 Oct 2026, FY26 loss ₹387 cr, 91 stores), IGH Holdings (CARE 16 Feb 2026), coal output (Nov 2026), Vodafone Idea holding (0.38% via IGH). R5 lowered 12 → 6 (EMIL's Vi stake is small). R8 lowered 12 → 8 (diamond lease reportedly surrendered in Nov 2024). R11 now easing. Each risk now shows the date its evidence was checked. Removed a disputed net-worth figure."
+    },
     {
       "date": "2026-12-18",
       "title": "Updated with FY2026 sustainability report",
@@ -96,10 +101,12 @@
       "owner": "CFO / Board",
       "summary": "Operating earnings do not cover interest. ICRA puts FY26 interest coverage at 0.9x and total debt at 13x OPBDITA, and expects debt to rise and free cash flow to stay negative through the capex phase.",
       "evidence": [
+        "Evidence checked 18 Dec 2026; newest source: ICRA 31 Jul 2026 (no newer EMIL rating action found from ICRA, CRISIL or CARE).",
         "ICRA (31 Jul 2026): FY26 consolidated operating income ₹6,284.9 cr, PAT ₹14.5 cr (FY25 loss ₹165 cr), interest coverage 0.9x, total debt/OPBDITA 13.0x.",
         "CRISIL (22 Jan 2026): expected cash accrual ₹200–250 cr a year in FY26–FY27 against debt obligations of ₹600–650 cr a year. Interest coverage fell to 1.85x in FY25 from 1.90x.",
         "CRISIL: net cash accrual to adjusted debt only 0.01x in FY25 (0.03x in FY24).",
-        "Standalone borrowings rose from ₹3,701 cr (Mar 2023) to ₹8,325 cr (Mar 2026) per MCA filings summarised by Tofler."
+        "CARE (16 Feb 2026): EMIL's investment arm IGH Holdings has ₹5,537 cr external debt (Jan 2026), interest coverage 0.96x in 9M FY26; its dividends and interest income do not cover interest and repayments, so it relies on refinancing and group support.",
+        "MCA filings via Tofler: standalone borrowings ₹8,325 cr at Mar 2026 (₹8,492 cr Mar 2025)."
       ],
       "impact_text": "Debt service depends on refinancing, group funding and cash reserves rather than earnings. A tighter credit market or a fall in group share prices would squeeze liquidity quickly.",
       "actions": [
@@ -116,8 +123,10 @@
       "sources": [
         "icra26",
         "crisil26",
+        "careigh",
         "tofler"
-      ]
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R2",
@@ -130,10 +139,11 @@
       "owner": "Mining Services CEO",
       "summary": "About ₹4,500–5,000 crore is being spent on the Bandha (Hindalco) and Subhadra/Angul (MCL) mine-developer contracts. Revenue starts only at first coal, now expected late FY27 or early FY28.",
       "evidence": [
+        "Evidence checked 18 Dec 2026; newest source: ICRA 31 Jul 2026; Bandha compliance report (Sep 2025 period).",
         "CRISIL: capex of ₹4,500–5,000 cr over FY26–FY29 for ACML, SCML and BCMD; coal extraction at Bandha and Angul expected late FY27 or early FY28. Long gestation, approvals and milestones are monitorable.",
         "ICRA: greenfield coal projects of about ₹4,600 cr carry execution risk; debt to rise during capex.",
-        "MCL told media in 2025 that Subhadra would start by end FY2025-26; current guidance points to FY2027-28, a slippage of about two years.",
-        "A parliamentary panel (Dec 2025) flagged clearance delays of up to nearly three years for coal mining projects."
+        "Bandha: Stage-II forest clearance 30 Apr 2025, consent to operate for initial mine development 5 Sep 2025; mine was pre-commissioning with no coal output as of Sep 2025 (Hindalco EC compliance report).",
+        "MCL said in Jun 2025 that Subhadra would start by end FY2025-26; CRISIL's Jan 2026 view of late FY27/early FY28 implies about two years' slippage. No newer public SCML timeline found."
       ],
       "impact_text": "Each year of delay adds interest during construction with no revenue, and can trigger a CRISIL downgrade (its stated trigger is significant time or cost overruns).",
       "actions": [
@@ -150,9 +160,11 @@
       "sources": [
         "crisil26",
         "icra26",
+        "bandhaec",
         "mcl",
-        "bscoal"
-      ]
+        "sr26"
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R3",
@@ -163,11 +175,12 @@
       "trend": "flat",
       "horizon": "Ongoing",
       "owner": "Board / Treasury",
-      "summary": "EMIL's financial flexibility comes from stakes in Hindalco, Grasim, Aditya Birla Capital, ABFRL, ABLBL, Aditya Birla Real Estate and Vodafone Idea, valued at about ₹47,600–50,800 crore. A market fall weakens EMIL directly.",
+      "summary": "EMIL's financial flexibility comes from stakes in Hindalco, Grasim, Aditya Birla Capital, ABFRL, ABLBL, Aditya Birla Real Estate and a small Vodafone Idea stake, held mainly through IGH Holdings and valued at about ₹47,600–50,800 crore. A market fall weakens EMIL directly.",
       "evidence": [
-        "CRISIL: investments worth ~₹50,828 cr at 31 Dec 2025, mainly through IGH Holdings; upgrade/downgrade triggers are tied to this value.",
-        "ICRA: listed equity worth ~₹47,621 cr at 31 Mar 2026; net external debt (excluding CCDs) ~16% of that. Downgrade trigger: above 25%.",
-        "Hindalco shares fell ~6% in Nov 2025 after the Novelis Oswego fire ($650 m cash-flow hit). Q2 FY27 (Nov 2026) was a record, easing this pressure for now."
+        "Evidence checked 18 Dec 2026; newest source: ICRA 31 Jul 2026 (holding values are as of Mar 2026; current market values not published).",
+        "ICRA (31 Jul 2026): listed equity worth ~₹47,621 cr at 31 Mar 2026; net external debt (excluding CCDs) ~16% of that. Downgrade trigger: above 25%.",
+        "CARE (16 Feb 2026): IGH's investments worth ~₹50,647 cr (31 Jan 2026); cover of unencumbered listed equity over debt 9.15x vs a 4x trigger.",
+        "Hindalco shares fell ~6% in Nov 2025 after the Novelis Oswego fire; Hindalco then posted a record Q2 FY27 profit (6 Nov 2026) with Oswego back to normal."
       ],
       "impact_text": "A ~35% fall in the portfolio value at today's debt would push net debt past ICRA's 25% trigger. Pledging or selling shares in a falling market would be costly.",
       "actions": [
@@ -181,11 +194,12 @@
         "Share of holdings pledged"
       ],
       "sources": [
-        "crisil26",
         "icra26",
+        "careigh",
         "hindalcoq2",
         "bsoswego"
-      ]
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R4",
@@ -196,15 +210,17 @@
       "trend": "flat",
       "horizon": "FY27 – FY28",
       "owner": "Board",
-      "summary": "EMIL holds ~51% of Novel Jewels, which still makes large losses as it builds stores. EMIL has put in ~₹1,230 crore and CRISIL expects another ₹800–900 crore within about 15 months.",
+      "summary": "EMIL holds ~51% of Novel Jewels (Indriya), which lost ₹387 crore in FY26 and ₹103 crore in Q1 FY27. ICRA expects operating losses through FY27. EMIL has put in ~₹1,230 crore and CRISIL expected another ₹800–900 crore.",
       "evidence": [
-        "ICRA (9 Apr 2026): Novel Jewels FY25 loss ₹333 cr on ₹688 cr income; 9M FY26 loss ₹332 cr on ₹1,966 cr income; negative operating margin (-9.9%).",
-        "CRISIL: EMIL infused ~₹1,230 cr till Dec 2025; another ₹800–900 cr likely over 12–15 months. Support beyond equity is a rating sensitivity.",
-        "Working capital use ₹2,353 cr of ₹3,650 cr sanctioned (Feb 2026). Sharp gold price rises have hurt volumes (ICRA)."
+        "Evidence checked 18 Dec 2026; newest source: ICRA 12 Oct 2026.",
+        "ICRA (12 Oct 2026): FY26 audited income ₹4,000 cr, loss ₹387 cr (operating margin -5.2%); Q1 FY27 income ₹1,215 cr, loss ₹103 cr; operating profit expected to stay negative through FY27.",
+        "ICRA (12 Oct 2026): rated limits raised from ₹4,000 cr to ₹5,950 cr, incl. new ₹650 cr CCDs; 91 stores (28 own, 63 franchise) at 17 Sep 2026; group has put in ~₹2,774 cr and plans ~₹5,000 cr.",
+        "ICRA: Novel Jewels placed ~₹500 cr of inter-corporate deposits with group entities, leaving ~₹48 cr free cash at 31 Mar 2026.",
+        "CRISIL (22 Jan 2026): EMIL infused ~₹1,230 cr till Dec 2025; another ₹800–900 cr likely over 12–15 months; support beyond equity is a rating sensitivity."
       ],
       "impact_text": "Money for the jewellery business competes with coal capex and debt service at a time when EMIL's own cash accrual is small.",
       "actions": [
-        "Fix a funding cap and a breakeven milestone (e.g. operating EBITDA positive by a set date) before each new tranche.",
+        "Fix a funding cap and a breakeven milestone (operating EBITDA positive by a set date) before each new tranche, including the ₹650 cr CCDs.",
         "Avoid guarantees or comfort letters beyond the equity commitment.",
         "Quarterly board review of store economics and gold-price hedging."
       ],
@@ -217,38 +233,43 @@
         "icranjl",
         "crisil26",
         "indriya"
-      ]
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R5",
-      "title": "Vodafone Idea: value and possible guarantee exposure",
+      "title": "Vodafone Idea: small stake, but group funding and guarantee calls",
       "category": "Portfolio",
-      "impact": 4,
-      "likelihood": 3,
+      "impact": 3,
+      "likelihood": 2,
       "trend": "down",
       "horizon": "FY27 – FY32",
       "owner": "Board / Treasury",
-      "summary": "EMIL owns Vodafone Idea shares. Vi's survival plan relies on a ~₹35,000 crore bank package that needs promoter-group guarantees. Whether any EMIL entity is a guarantor is not public and should be confirmed.",
+      "summary": "EMIL's direct exposure is small: its subsidiary IGH Holdings owns 0.38% of Vi (about 40.8 crore shares, roughly ₹470 crore at mid-Dec 2026 prices). The bigger risk is being asked to fund or guarantee Vi as the group backs its revival.",
       "evidence": [
-        "CRISIL lists Vodafone Idea among EMIL's investments.",
-        "Jan 2026: Cabinet froze Vi's AGR dues at ₹87,695 cr, payable over 10 years from FY2031-32.",
-        "15 Dec 2026: SBI set to sanction its share of the ~₹35,000 cr package; promoter-group guarantees (agreed Aug 2026) are a key condition. Vi lost ₹3,754 cr in the June 2026 quarter."
+        "Evidence checked 18 Dec 2026; newest source: Vi funding news 15 Dec 2026; shareholding at 31 Mar 2026.",
+        "Vi shareholding (31 Mar 2026): IGH Holdings 40,75,28,454 shares (0.38%). EMIL itself is not listed as a holder.",
+        "Jun 2026: the Aditya Birla Group is putting ₹4,730 cr into Vi via warrants issued to Suryaja Investments (not an EMIL entity).",
+        "Aug–Dec 2026: Vi's ~₹35,000 cr bank package needs promoter-group guarantees; which entities give them is not public. Vi lost ₹3,754 cr in the Jun 2026 quarter.",
+        "Jan 2026: AGR dues frozen at ₹87,695 cr, payable from FY2031-32."
       ],
-      "impact_text": "Vi is now less likely to fail than a year ago (trend easing), but a guarantee would put a large contingent liability next to EMIL's thin earnings.",
+      "impact_text": "A full loss of the Vi stake would be small for EMIL, but a guarantee or a call for fresh money would sit next to EMIL's thin earnings.",
       "actions": [
-        "Confirm and disclose to the board whether EMIL or its subsidiaries give any guarantee or undertaking for Vi debt.",
-        "If yes, model the guarantee in liquidity stress tests and set a limit."
+        "Confirm to the board whether EMIL, IGH or any subsidiary gives a guarantee or undertaking for Vi's bank debt.",
+        "If yes, include it in liquidity stress tests and set a limit."
       ],
       "kri": [
         "Vi share price",
-        "Vi funding drawdown",
-        "Any EMIL guarantee amount"
+        "Any EMIL/IGH guarantee amount",
+        "Vi bank funding drawdown"
       ],
       "sources": [
-        "crisil26",
-        "viagr",
-        "visbi"
-      ]
+        "vishp",
+        "viwarrant",
+        "visbi",
+        "viagr"
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R6",
@@ -261,6 +282,7 @@
       "owner": "Mining Services CEO",
       "summary": "Mining revenue comes from a handful of contracts with ECL, THDC India, MCL and Hindalco. The RCML (ECL, Godda) agreements run only to March 2030 and BCML has already shut. New limestone mining work for UltraTech helps diversify, but is still small.",
       "evidence": [
+        "Evidence checked 18 Dec 2026; newest source: EMIL Sustainability Report FY2026.",
         "CRISIL: RCML agreements with ECL run to March 2030; ACML's THDC contract runs 25 years.",
         "EMIL sustainability report FY25: BCML operations shut down after December 2024.",
         "Fixed fees and pass-through costs reduce volatility but tie revenue to the owners' mining and offtake plans.",
@@ -282,7 +304,8 @@
         "crisil26",
         "sr25",
         "sr26"
-      ]
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R7",
@@ -295,10 +318,11 @@
       "owner": "Mining Services CEO / CSR head",
       "summary": "The Bandha block in Singrauli affects about 2,083 households on 1,851 ha, including ~808 ha of forest. Villagers dispute compensation and forest-rights decisions, and a public interest case is pending in the MP High Court.",
       "evidence": [
-        "Land Conflict Watch: villagers claim only ~30% of compensation was paid by April 2026, yet mining work reportedly began in April 2026.",
-        "Only two individuals found eligible under forest rights claims; allegations of forced Gram Sabha consent.",
-        "MP High Court: W.P. 11257/2021 (PIL) pending; W.P. 9390/2025 challenge to LARR acquisition was rejected.",
-        "Hindalco now owns the block (EMMRL acquisition completed 1 Dec 2025); EMIL's BCMD division is the mine developer."
+        "Evidence checked 18 Dec 2026; newest source: Land Conflict Watch (2026) and Hindalco compliance report; no newer news found.",
+        "Land Conflict Watch (latest available, 2026): ~2,083 households and 1,851 ha affected; villagers claimed only ~30% of compensation paid by April 2026, yet mining work reportedly began in April 2026. Not confirmed by an official source.",
+        "Official record: R&R benefits and compensation 'will be' provided under the approved R&R policy (Hindalco EC compliance report, Apr–Sep 2025). No paid amounts disclosed.",
+        "MP High Court: W.P. 11257/2021 (PIL) pending (last listed Jan 2024); W.P. 9390/2025 challenge to LARR acquisition rejected.",
+        "Hindalco owns the block (EMMRL acquisition completed 1 Dec 2025); EMIL's BCMD division is the mine developer. The FY2026 sustainability report notes land, clearances and R&R work under way but reports no disputes."
       ],
       "impact_text": "Protests or a court order could stop work, delaying first coal (R2) and damaging the group's reputation.",
       "actions": [
@@ -313,40 +337,44 @@
       ],
       "sources": [
         "lcw",
+        "bandhaec",
         "hindalcoemmrl",
-        "crisil26"
-      ]
+        "sr26"
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R8",
-      "title": "Bunder diamond project stuck: court stay and no forest clearance",
+      "title": "Bunder diamond project: lease reportedly surrendered, write-off risk",
       "category": "Legal & ESG",
-      "impact": 3,
+      "impact": 2,
       "likelihood": 4,
-      "trend": "flat",
+      "trend": "down",
       "horizon": "Ongoing",
       "owner": "Board",
-      "summary": "EMIL won the Bunder (Buxwaha, MP) diamond lease in 2019. It needs about 382 ha of protected forest and the felling of ~2.15 lakh trees. The MP High Court has halted mining or construction without permission and ICRA notes a regulatory rejection.",
+      "summary": "EMIL won the Bunder (Buxwaha, MP) diamond lease in 2019, but the MP High Court barred mining or construction without its permission in Oct 2021. EMIL reportedly surrendered the lease in Nov 2024 and the state plans to re-auction it. The remaining risk is write-off of money spent and reputational fallout.",
       "evidence": [
-        "ICRA (Jul 2026): diamond project faces regulatory rejection and an MP High Court order halting mining or construction without permission.",
-        "NGT Central Zone (Jan 2023) dismissed challenges only as premature; petitioners may return once clearances are granted.",
-        "ETV Bharat (Jun 2025): 2,15,875 trees to be felled; strong local and national opposition."
+        "Evidence checked 18 Dec 2026; newest source: Land Conflict Watch 2 Jun 2026; ICRA 31 Jul 2026.",
+        "Land Conflict Watch (updated 2 Jun 2026): EMIL reportedly surrendered the lease in Nov 2024, citing litigation and the High Court stay; state reportedly plans a re-auction. Single source, not confirmed by EMIL or the state.",
+        "ICRA (31 Jul 2026): the diamond project faces regulatory rejection and an MP High Court order halting mining or construction without permission.",
+        "MP High Court interim order 26 Oct 2021; no effective hearing since Jan 2022 (as of Mar 2026). NGT dismissed challenges as premature in Jan 2023."
       ],
-      "impact_text": "Money spent may need to be written off, and pursuing it carries reputational risk for the Aditya Birla brand.",
+      "impact_text": "If the lease is surrendered, spending to date (auction payments, studies) may need to be written off, and any refund or claim depends on the state.",
       "actions": [
-        "Board decision on continue, redesign (smaller footprint) or exit, with an impairment test.",
-        "Cap further spending until forest clearance is clear."
+        "Confirm the lease status formally and disclose it to the board.",
+        "Test capitalised Bunder spend for impairment; pursue any refund of deposits.",
+        "Close out any related liabilities and litigation."
       ],
       "kri": [
         "Capitalised spend on Bunder",
-        "Status of forest clearance",
-        "Court hearing outcomes"
+        "Refund/claim status"
       ],
       "sources": [
+        "lcwbunder",
         "icra26",
-        "ngt",
-        "etv"
-      ]
+        "ngt"
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R9",
@@ -359,6 +387,7 @@
       "owner": "COO",
       "summary": "EMIL's iron ore mining ended when its Odisha leases expired in March 2020; the business closed in 2021. The 1 MTPA beneficiation and pellet plant (IoBP) had stabilisation problems and losses, and the FY2026 sustainability report says it has now concluded operations.",
       "evidence": [
+        "Evidence checked 18 Dec 2026; newest source: EMIL Sustainability Report FY2026.",
         "ICRA: earnings expected to stay subdued after the iron ore business closed in 2021.",
         "CRISIL: pellet plant commissioned 2021 has faced stabilisation issues and operating losses.",
         "Sustainability report FY25 mentions 'extended idle operations' at the plant.",
@@ -379,7 +408,8 @@
         "crisil26",
         "sr25",
         "sr26"
-      ]
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R10",
@@ -392,8 +422,10 @@
       "owner": "CFO / Company Secretary",
       "summary": "EMIL is moving its ~156 MW renewables to Aditya Birla Renewables (ABReL) by slump sale and putting in ₹500 crore, and it sold its coal-block company EMMRL to Hindalco. These deals need approvals and change EMIL's cash profile.",
       "evidence": [
-        "NCLT Kolkata first-motion order 28 Apr 2026; NCLT Mumbai first motion for the composite scheme reported 17 Oct 2026. Appointed date 1 Apr 2025.",
-        "EMIL gets 39,90,75,667 ABReL shares as consideration and will hold 40–45% of ABReL common equity (CRISIL).",
+        "Evidence checked 18 Dec 2026; newest source: LiveLaw 17 Oct 2026; no final NCLT order found.",
+        "NCLT Kolkata first-motion order 28 Apr 2026; NCLT Mumbai first motion reported 17 Oct 2026. Appointed date 1 Apr 2025. No final (second-motion) sanction found as of 18 Dec 2026.",
+        "EMIL gets 39,90,75,667 ABReL shares at ₹10.15 each (~₹405 cr) as consideration and will hold 40–45% of ABReL common equity (CRISIL); EMIL also commits ₹500 cr.",
+        "EMIL's FY2026 sustainability report still lists ~155 MW of renewables as its own, consistent with the transfer not yet being effective.",
         "Hindalco completed the EMMRL acquisition on 1 Dec 2025 and took over its external debt."
       ],
       "impact_text": "EMIL swaps steady renewable cash flow for a minority stake; delays in final NCLT sanction or tax treatment could hold up the scheme.",
@@ -407,9 +439,12 @@
       ],
       "sources": [
         "nclt",
+        "scheme",
         "crisil26",
+        "sr26",
         "hindalcoemmrl"
-      ]
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R11",
@@ -417,13 +452,14 @@
       "category": "Market",
       "impact": 3,
       "likelihood": 3,
-      "trend": "flat",
+      "trend": "down",
       "horizon": "FY27 – FY30",
       "owner": "Strategy",
-      "summary": "MDO volumes depend on coal owners' output plans. India's coal output dipped slightly in FY26, new rules add approval steps, and the long-term energy plan shifts toward non-fossil power.",
+      "summary": "MDO volumes depend on coal owners' output plans. Output has picked up again (Nov 2026 up 4.2%), but new approval rules, state levies and the long-term shift to non-fossil power remain.",
       "evidence": [
-        "S&P Global (Sep 2026): FY26 coal output 1.04 bn t, 0.6% below FY25; Jan–Jun 2026 output down ~2.4%.",
-        "Draft rules (Dec 2025) require board approval and Coal Controller sign-off before opening coal mines.",
+        "Evidence checked 18 Dec 2026; newest source: Coal output data 2 Dec 2026.",
+        "Ministry of Coal data (2 Dec 2026): Nov 2026 output 96.59 Mt (+4.2%), offtake 94.10 Mt (+9.3%); Apr–Nov 2026 output 636.47 Mt (+2.7%).",
+        "S&P Global (1 Sep 2026): FY26 output 1.04 bn t, 0.6% below FY25; imports down as domestic coal substitutes.",
         "Coal India said state levies added ~₹7,000 cr to FY26 costs (Aug 2026)."
       ],
       "impact_text": "Lower offtake or extra approvals can slow ramp-up and cut volume-linked fees.",
@@ -436,9 +472,10 @@
         "Policy changes affecting MDOs"
       ],
       "sources": [
-        "spcoal",
-        "bscoal"
-      ]
+        "coalnov",
+        "spcoal"
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R12",
@@ -451,7 +488,9 @@
       "owner": "Ferro Alloys head",
       "summary": "The Noble Ferro Alloys unit makes ferro vanadium and ferro molybdenum. Prices and demand were soft in 2026, with cheaper Chinese material.",
       "evidence": [
-        "BigMint (Jun 2026): Indian ferro vanadium ~₹13.98 lakh/t, weak demand, falling vanadium pentoxide; Chinese prices down RMB 3,500/t week-on-week."
+        "Evidence checked 18 Dec 2026; newest source: BigMint 17 Jun 2026 (no newer public price found).",
+        "BigMint (17 Jun 2026, latest found): Indian ferro vanadium ~₹13.98 lakh/t, weak demand, falling vanadium pentoxide; Chinese prices falling.",
+        "EMIL Sustainability Report FY2026: ferro alloys market described as volatile; FeV and FeMo now BIS-certified."
       ],
       "impact_text": "Small share of earnings, but margin swings add to volatility.",
       "actions": [
@@ -461,8 +500,10 @@
         "Ferro vanadium spread over V2O5"
       ],
       "sources": [
-        "bigmint"
-      ]
+        "bigmint",
+        "sr26"
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R13",
@@ -475,6 +516,7 @@
       "owner": "Head HSE",
       "summary": "EMIL reported zero fatalities and zero lost-time injuries in FY25 and FY26 (one fatality in FY24), but new mines raise exposure. Its climate risk assessment flags changing rainfall (drainage, erosion, water) and rising mine heat.",
       "evidence": [
+        "Evidence checked 18 Dec 2026; newest source: EMIL Sustainability Report FY2026.",
         "Sustainability report FY2026: 0 fatalities and 0 lost-time injuries in FY26 and FY25; FY24 had 1 fatality and 3 lost-time injuries. Reported unsafe acts/conditions fell from 8,600 to 4,876.",
         "FY2026: climate risk assessment found changing rainfall could affect drainage, water management and erosion at mine sites; rising mine temperatures led to heat-stress measures.",
         "FY2026: Scope 1 emissions down 3.8%, Scope 2 down 7.2%, water withdrawal down 34.8%; net-zero 2050 roadmap prepared.",
@@ -496,7 +538,8 @@
         "sr26",
         "sr25",
         "sc2017"
-      ]
+      ],
+      "asOf": "18 Dec 2026"
     },
     {
       "id": "R14",
@@ -509,6 +552,7 @@
       "owner": "CHRO",
       "summary": "Employee turnover jumped to 34.5% in FY26 from about 7.7% and headcount fell from 873 to 680, mainly because BCML closed. EMIL now needs experienced mining staff to start Bandha and SCML.",
       "evidence": [
+        "Evidence checked 18 Dec 2026; newest source: EMIL Sustainability Report FY2026.",
         "Sustainability report FY2026: total employee turnover 34.51% (male 35.26%, female 17.91%), attributed to the planned end of BCML's MCL contract.",
         "Headcount fell from 873 to 680 (about 22%); 2,925 contract workers.",
         "Two greenfield mines (Bandha, SCML) and new UltraTech sites are ramping up at the same time (see R2, R6)."
@@ -526,18 +570,20 @@
       ],
       "sources": [
         "sr26"
-      ]
+      ],
+      "asOf": "18 Dec 2026"
     }
   ],
   "positives": [
-    "CRISIL AA-/Stable and A1+ reaffirmed (Jan 2026); ICRA A1+ on ₹1,500 cr CP (Jul 2026).",
-    "Strong liquidity: ~₹1,509 cr cash and liquid investments (Mar 2026).",
+    "CRISIL AA-/Stable and A1+ (Jan 2026); ICRA A1+ on ₹1,500 cr CP (Jul 2026); CARE A1+ (Feb 2026).",
+    "Liquidity: ~₹1,509 cr cash and liquid investments (Mar 2026).",
     "Aditya Birla Group put in about ₹8,871 cr from FY19 to FY26 (ICRA).",
+    "Zero fatalities and lost-time injuries in FY25 and FY26.",
     "Orissa High Court upheld cancellation of a ₹13.5 cr customs demand (Jan 2026).",
-    "Hindalco record profit in Q2 FY27 lifts the value of EMIL's main holding."
+    "Hindalco record profit in Q2 FY27 (Nov 2026) supports the value of EMIL's main holding."
   ],
   "financials": {
-    "note": "Consolidated figures from rating agencies use different bases; standalone balance sheet from MCA filings via Tofler.",
+    "note": "Rating-agency figures are consolidated (ICRA 31 Jul 2026, CRISIL 22 Jan 2026). Standalone borrowings from MCA filings via Tofler. Standalone net worth removed: Tofler (₹52,881 cr) and the scheme filing (₹20,139 cr) disagree.",
     "rows": [
       [
         "Metric",
@@ -570,10 +616,10 @@
         "8,325"
       ],
       [
-        "Standalone net worth (₹ cr)",
-        "39,061",
-        "45,331",
-        "52,881"
+        "Novel Jewels loss (₹ cr)",
+        "–",
+        "-333",
+        "-387"
       ]
     ]
   },
@@ -587,6 +633,16 @@
       "effect": "mixed",
       "risk": "R5",
       "why": "Improves Vi's survival odds (supports EMIL's stake) but relies on promoter-group guarantees."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "India's coal output rises 4.2% in November 2026; offtake up 9.3%",
+      "source": "Indian Masterminds",
+      "url": "https://indianmasterminds.com/news/india-coal-production-offtake-growth-november-2026-255105/",
+      "impact": "Low",
+      "effect": "positive",
+      "risk": "R11",
+      "why": "Stronger coal demand supports volumes at EMIL's mine-developer contracts."
     },
     {
       "date": "2026-11-06",
@@ -607,6 +663,16 @@
       "effect": "neutral",
       "risk": "R10",
       "why": "EMIL gets ~39.9 crore ABReL shares; scheme still needs final sanction."
+    },
+    {
+      "date": "2026-10-12",
+      "title": "ICRA reaffirms Novel Jewels at A (Stable), lifts limits to ₹5,950 cr; FY26 loss ₹387 cr",
+      "source": "ICRA",
+      "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/146254",
+      "impact": "High",
+      "effect": "negative",
+      "risk": "R4",
+      "why": "EMIL's 51%-owned jewellery arm keeps losing money and is raising more debt and CCDs."
     },
     {
       "date": "2026-09-01",
@@ -639,6 +705,16 @@
       "why": "Weak pricing for EMIL's Vapi ferro alloys unit."
     },
     {
+      "date": "2026-06-12",
+      "title": "Aditya Birla Group to put ₹4,730 cr into Vodafone Idea via warrants",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aditya-birla-group-to-infuse-rs-4730-crore-into-vodafone-idea-report-536519-2026-06-12",
+      "impact": "Medium",
+      "effect": "mixed",
+      "risk": "R5",
+      "why": "Group is backing Vi through Suryaja Investments, not EMIL, but shows continued group commitment."
+    },
+    {
       "date": "2026-04-28",
       "title": "NCLT Kolkata first-motion order for EMIL's renewable slump sale",
       "source": "LiveLaw",
@@ -647,6 +723,16 @@
       "effect": "neutral",
       "risk": "R10",
       "why": "Restructuring step under way."
+    },
+    {
+      "date": "2026-04-15",
+      "title": "Bandha coal block: mining work reportedly begins before compensation is complete",
+      "source": "Land Conflict Watch",
+      "url": "https://www.landconflictwatch.org/conflicts/coal-mining-displacement-and-forest-rights-contestations-around-the-bandha-coal-block-in-singrauli",
+      "impact": "High",
+      "effect": "negative",
+      "risk": "R7",
+      "why": "Raises the risk of protests or court orders stopping EMIL's MDO work at Bandha. Exact date not given by the source (April 2026)."
     },
     {
       "date": "2026-04-09",
@@ -659,14 +745,14 @@
       "why": "Jewellery venture still burning cash that EMIL helps fund."
     },
     {
-      "date": "2026-04-01",
-      "title": "Bandha coal block: mining work reportedly begins before compensation is complete",
-      "source": "Land Conflict Watch",
-      "url": "https://www.landconflictwatch.org/conflicts/coal-mining-displacement-and-forest-rights-contestations-around-the-bandha-coal-block-in-singrauli",
-      "impact": "High",
-      "effect": "negative",
-      "risk": "R7",
-      "why": "Raises the risk of protests or court orders stopping EMIL's MDO work at Bandha. Date approximate (April 2026)."
+      "date": "2026-02-16",
+      "title": "CARE reaffirms A1+ for EMIL's investment arm IGH Holdings; CP limit raised to ₹4,000 cr",
+      "source": "CARE Ratings",
+      "url": "https://www.careratings.com/upload/CompanyFiles/PR/202602130254_IGH_Holdings_Private_Limited.pdf",
+      "impact": "Medium",
+      "effect": "mixed",
+      "risk": "R1",
+      "why": "Holdings worth ~₹50,647 cr back EMIL, but IGH's income does not cover its interest."
     },
     {
       "date": "2026-01-22",
@@ -729,8 +815,8 @@
       "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/144774"
     ],
     "icranjl": [
-      "ICRA rating rationale, Novel Jewels, 9 Apr 2026",
-      "https://www.icra.in/Rating/GetRationalReportFilePdf?id=142267"
+      "ICRA rating rationale, Novel Jewels, 12 Oct 2026",
+      "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/146254"
     ],
     "tofler": [
       "Tofler: EMIL MCA financial summary",
@@ -743,10 +829,6 @@
     "mcl": [
       "Outlook Business: MCL new mines in Talcher",
       "https://www.outlookbusiness.com/corporate/mcl-to-start-operation-in-two-new-coal-mines-in-odishas-talcher-area-by-fy-2029-30"
-    ],
-    "bscoal": [
-      "Business Standard: coal mining news",
-      "https://www.business-standard.com/topic/coal-mining"
     ],
     "hindalcoq2": [
       "DSIJ: Hindalco Q2 FY27 results",
@@ -781,28 +863,56 @@
       "https://cdn.prod.website-files.com/5d70c9269b8d7bd25d8b1696/6a2ed21dd01b1eccb7413a8a_9OVgTpslszOnvXbiUpKdm7H06BFzuzKJ2Xm1x26j9Lc.pdf"
     ],
     "etv": [
-      "ETV Bharat: Buxwaha diamond deposits, Jun 2025",
+      "ETV Bharat: Buxwaha diamond deposits, Jun 2025 (background)",
       "https://www.etvbharat.com/en/!state/buxwaha-diamond-deposits-stand-between-potential-bounty-and-environmental-concerns-enn25060504398"
     ],
     "nclt": [
       "LiveLaw: NCLT renewable transfer, Oct 2026",
       "https://www.livelawbiz.com/company-law/nclt/nclt-mumbai-allows-first-motion-transfer-of-essel-minings-renewable-energy-business-to-aditya-birla-renewables-555160"
     ],
-    "spcoal": [
-      "S&P Global: India coal import substitution, Sep 2026",
-      "https://www.spglobal.com/energy/en/news-research/latest-news/coal/090126-indias-coal-import-substitution-drive-reaches-its-engineering-limits"
-    ],
     "bigmint": [
-      "BigMint: ferro vanadium prices, Jun 2026",
+      "BigMint: ferro vanadium prices, 17 Jun 2026 (latest found)",
       "https://www.bigmint.co/insights/detail/india-ferro-vanadium-prices-stay-muted-as-buyers-resist-fresh-inventory-build-up-760874"
     ],
     "sc2017": [
-      "Down To Earth: Supreme Court fines Odisha miners, 2017",
+      "Down To Earth: Supreme Court fines Odisha miners, 2017 (historical)",
       "https://www.downtoearth.org.in/amp/story/mining/supreme-court-fines-illegal-miners-in-odisha-directs-fund-to-be-used-for-tribal-benefit-in-mining-districts-58388"
     ],
     "sr26": [
       "EMIL Sustainability Report FY2026 (Apr 2025 – Mar 2026)",
       "https://www.esselmining.com/docs/EMIL-Sustainability-Report-FY2026.pdf"
+    ],
+    "careigh": [
+      "CARE Ratings press release, IGH Holdings (EMIL subsidiary), 16 Feb 2026",
+      "https://www.careratings.com/upload/CompanyFiles/PR/202602130254_IGH_Holdings_Private_Limited.pdf"
+    ],
+    "vishp": [
+      "Vodafone Idea shareholding pattern, 31 Mar 2026",
+      "https://www.myvi.in/documents/106724/182747/SHP-31March-2026.html"
+    ],
+    "viwarrant": [
+      "Business Today: ₹4,730 cr ABG warrants in Vi, Jun 2026",
+      "https://www.businesstoday.in/latest/corporate/story/aditya-birla-group-to-infuse-rs-4730-crore-into-vodafone-idea-report-536519-2026-06-12"
+    ],
+    "bandhaec": [
+      "Bandha coal mine EC compliance report (Apr–Sep 2025), Hindalco",
+      "https://www.hindalco.com/Upload/PDF/bandha-coal-mine-ec-compliance-report-fy2025-26.pdf"
+    ],
+    "lcwbunder": [
+      "Land Conflict Watch: Buxwaha diamond project (updated 2 Jun 2026)",
+      "https://www.landconflictwatch.org/conflicts/diamond-mining-project-in-mp-s-buxwaha-violates-environmental-laws-threatens-forests-biodiversity"
+    ],
+    "coalnov": [
+      "Indian Masterminds: India coal output Nov 2026 (2 Dec 2026)",
+      "https://indianmasterminds.com/news/india-coal-production-offtake-growth-november-2026-255105/"
+    ],
+    "scheme": [
+      "ScanX: EMIL renewable slump sale scheme details",
+      "https://scanx.trade/stock-market-news/orders-deals/emil-completes-renewable-energy-assets-transfer-through-slump-sale/28561562"
+    ],
+    "spcoal": [
+      "S&P Global: India coal import substitution, 1 Sep 2026",
+      "https://www.spglobal.com/energy/en/news-research/latest-news/coal/090126-indias-coal-import-substitution-drive-reaches-its-engineering-limits"
     ]
   }
 }

@@ -87,10 +87,10 @@ function sorted(){return D.risks.slice().sort(function(a,b){return score(b)-scor
 
 function riskCard(r){
   var s=score(r),b=band(s);
-  var h='<div class="card risk'+(OPEN[r.id]?' open':'')+'" onclick="tog(\''+r.id+'\',event)"><div class="rhead"><div class="score s-'+b[0]+'">'+s+'<small>'+b[1]+'</small></div><div><div class="rtitle">'+esc(r.id)+' · '+esc(r.title)+'</div><div class="meta">'+esc(r.category)+' · '+trend(r.trend)+' · '+esc(r.horizon)+'</div></div></div>';
+  var h='<div class="card risk'+(OPEN[r.id]?' open':'')+'" onclick="tog(\''+r.id+'\',event)"><div class="rhead"><div class="score s-'+b[0]+'">'+s+'<small>'+b[1]+'</small></div><div><div class="rtitle">'+esc(r.id)+' · '+esc(r.title)+'</div><div class="meta">'+esc(r.category)+' · '+trend(r.trend)+' · '+esc(r.horizon)+(r.asOf?' · checked '+esc(r.asOf):'')+'</div></div></div>';
   h+='<div class="body"><div>'+esc(r.summary)+'</div>';
   h+='<div class="grid2" style="margin-top:8px"><div>Impact '+r.impact+'/5<div class="bar"><i style="width:'+r.impact*20+'%;background:var(--crit)"></i></div></div><div>Likelihood '+r.likelihood+'/5<div class="bar"><i style="width:'+r.likelihood*20+'%;background:var(--high)"></i></div></div></div>';
-  h+='<h3>Evidence</h3><ul>'+r.evidence.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>';
+  if(r.asOf){var ec=r.evidence.filter(function(x){return x.indexOf('Evidence checked')===0})[0];if(ec)h+='<div class="meta" style="margin-top:6px">'+esc(ec)+'</div>'}h+='<h3>Evidence</h3><ul>'+r.evidence.filter(function(x){return x.indexOf('Evidence checked')!==0}).map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>';
   h+='<h3>Why it matters</h3><div>'+esc(r.impact_text)+'</div>';
   h+='<h3>Recommended management actions</h3><ul>'+r.actions.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>';
   if(r.kri&&r.kri.length)h+='<h3>Indicators to watch</h3><ul>'+r.kri.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>';
