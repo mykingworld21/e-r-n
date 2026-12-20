@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-19",
-  "updatedNote": "Daily refresh 19 Dec 2026: 4 news items added, risk register unchanged",
+  "updated": "2026-12-20",
+  "updatedNote": "Daily refresh 20 Dec 2026: 2 news items added, risk register unchanged",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-20",
+      "title": "No material new developments today",
+      "text": "Added 2 news items: the Centre's order for a safety audit of all mines, private operators included, after the Chinakuri blast, and Grasim and GIP's ₹2,100 cr investment in Aditya Birla Renewables (the buyer of EMIL's renewable business). No risk was re-scored: no new rating action, court order or incident at an EMIL site was found. Watching: the outcome of the nationwide mine safety audit and the Coal Ministry's 15-day probe into Chinakuri, which could bring new rules for private mine developer-operators (R13, R11, R2)."
+    },
     {
       "date": "2026-12-19",
       "title": "No material new developments today",
@@ -660,6 +665,16 @@
       "why": "Lowers execution risk on Hindalco's largest project, which supports the value of EMIL's Hindalco shares."
     },
     {
+      "date": "2026-12-17",
+      "title": "Centre orders safety audit of all mines in India, private operators included, after the Chinakuri blast",
+      "source": "ThePrint (PTI)",
+      "url": "https://theprint.in/india/centre-to-undertake-safety-audit-of-all-mines-across-country-union-minister-reddy/3129550/",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R13",
+      "why": "EMIL's privately run coal mines for Coal India (such as the ECL Rajmahal mine) fall within the audit, so any adverse finding or stricter rules could add cost or interrupt work at its sites."
+    },
+    {
       "date": "2026-12-16",
       "title": "Hindalco and Rio Tinto sign non-binding MoU to explore a JV adding ~375,000 t/yr of smelting at Mahan",
       "source": "Rio Tinto",
@@ -678,6 +693,16 @@
       "effect": "mixed",
       "risk": "R5",
       "why": "Improves Vi's survival odds (supports EMIL's stake) but relies on promoter-group guarantees."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Grasim and GIP to invest about ₹2,100 cr in Aditya Birla Renewables through a preferential issue",
+      "source": "CNBC-TV18 (via TradingView)",
+      "url": "https://www.tradingview.com/news/cnbctv:916b8b3b2094b:0/",
+      "impact": "Low",
+      "effect": "positive",
+      "risk": "R10",
+      "why": "Fresh capital for Aditya Birla Renewables, the company taking over EMIL's renewable business in exchange for shares, supports the value of the stake EMIL will receive."
     },
     {
       "date": "2026-12-02",
