@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-20",
-  "updatedNote": "Daily refresh 20 Dec 2026: 2 news items added, risk register unchanged",
+  "updated": "2026-12-21",
+  "updatedNote": "Daily refresh 21 Dec 2026: 1 news item added, risk register unchanged",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-21",
+      "title": "No material new developments today",
+      "text": "Added 1 news item: the Coal Ministry's high-level panel on the Chinakuri No. 3 blast (report due within 15 days). No risk was re-scored: no new rating action, court order, filing or incident at an EMIL site was found for EMIL, IGH Holdings or Novel Jewels. Watching: an unconfirmed report that ECL has started blacklisting the Chinakuri operator (Innovative Mining Projects), and the panel's findings, which could bring new safety rules for MDO-run mines (R13, R11, R2)."
+    },
     {
       "date": "2026-12-20",
       "title": "No material new developments today",
@@ -634,6 +639,16 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-12-18",
+      "title": "Coal Ministry sets up high-level panel to probe the Chinakuri No. 3 blast; report due in 15 days",
+      "source": "ThePrint (PTI)",
+      "url": "https://theprint.in/india/centre-forms-high-level-panel-to-probe-chinakuri-coal-mine-blast/3130251/",
+      "impact": "Low",
+      "effect": "neutral",
+      "risk": "R13",
+      "why": "The panel, chaired by former Secretary Shailesh Kumar Singh, will look at lapses by mine management, contractors and regulators at an ECL mine run by a private developer-operator, so its findings (due early January) could bring stricter safety rules for MDO mines like EMIL's; it does not touch an EMIL site."
+    },
     {
       "date": "2026-12-18",
       "title": "Coal mine blast at ECL's MDO-run Chinakuri No. 3 colliery: toll rises to 42, about 20 still trapped",
