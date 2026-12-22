@@ -2,7 +2,7 @@
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
   "updated": "2026-12-22",
-  "updatedNote": "Daily refresh 22 Dec 2026: 6 news items added, risk register unchanged",
+  "updatedNote": "Daily refresh 22 Dec 2026: 6 news items added, R7 evidence updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -57,8 +57,8 @@
   "whatsnew": [
     {
       "date": "2026-12-22",
-      "title": "No material new developments today",
-      "text": "Added 6 news items. Two are new: ECL will review its mine developer-operator (MDO) contracts after the Chinakuri blast, and a member of the official probe says the MDO model needs scrutiny. One covers Coal Ministry mining-plan rules that took effect on 20 December. Three are older local reports that earlier scans missed: protests by displaced villagers at Bandha (September), Amelia (October) and both sites (November). No risk was re-scored: no order, contract change or long stoppage at an EMIL site was found, and R7 already scores 4 × 4. Watching: the ECL review, because ECL is RCML's customer (R11, R6), the probe report due early January, and whether the Singrauli protests stop work (R7, R2)."
+      "title": "R7 now covers Amelia; no scores changed",
+      "text": "Added 6 news items. Two are new: ECL will review its mine developer-operator (MDO) contracts after the Chinakuri blast, and a member of the official probe says the MDO model needs scrutiny. One covers Coal Ministry mining-plan rules that took effect on 20 December. Three are older local reports that earlier scans missed: protests by displaced villagers at Bandha (September), Amelia (October) and both sites (November). No risk was re-scored: no order, contract change or long stoppage at an EMIL site was found, and R7 already scores 4 × 4. Watching: the ECL review, because ECL is RCML's customer (R11, R6), the probe report due early January, and whether the Singrauli protests stop work (R7, R2). Correction: R7 wrongly said no newer news was found. It now lists the September to November protests and covers Amelia as well as Bandha; its score stays 4 × 4."
     },
     {
       "date": "2026-12-21",
@@ -329,26 +329,32 @@
     },
     {
       "id": "R7",
-      "title": "Land, rehabilitation and forest-rights conflict at Bandha",
+      "title": "Land, rehabilitation and forest-rights conflict at Bandha and Amelia",
       "category": "Legal & ESG",
       "impact": 4,
       "likelihood": 4,
       "trend": "up",
       "horizon": "Now – FY28",
       "owner": "Mining Services CEO / CSR head",
-      "summary": "The Bandha block in Singrauli affects about 2,083 households on 1,851 ha, including ~808 ha of forest. Villagers dispute compensation and forest-rights decisions, and a public interest case is pending in the MP High Court.",
+      "summary": "The Bandha block in Singrauli affects about 2,083 households on 1,851 ha, including ~808 ha of forest. Villagers dispute compensation and forest-rights decisions, and a public interest case is pending in the MP High Court. At Amelia, the THDC mine run by EMIL's subsidiary ACML, displaced villagers disrupted work and coal transport in October 2026 over unpaid benefits.",
       "evidence": [
-        "Evidence checked 18 Dec 2026; newest source: Land Conflict Watch (2026) and Hindalco compliance report; no newer news found.",
+        "Evidence checked 22 Dec 2026; newest source: Lalluram, 3 Nov 2026 (local press; no official confirmation found).",
+        "3 Nov 2026 (Lalluram): villagers blocked mining company vehicles in Singrauli over roads, power and water; the report names both Amelia and the Bandha block. Duration not stated.",
+        "27 Oct 2026 (Navabharat): displaced villagers' sit-in at the Amelia mine gate disrupted work all day; a village head said about 270 people had not received full benefits.",
+        "12 Oct 2026 (People's Update): protesters stopped coal transport at Amelia. THDC said most villagers had been paid and the rest of the money was deposited with the district administration.",
+        "21 Sep 2026 (People's Update): a Bandha villager was taken to hospital after a suicide attempt during tree felling; a local leader warned of an agitation to stop mining. No stoppage was reported.",
+        "ICRA (28 Jan 2026): EMIL has a 79.39% economic interest in ACML, which has a 28-year contract to run Amelia for THDC; ACML's FY25 operating income was ₹577.5 cr and PAT ₹44.5 cr.",
         "Land Conflict Watch (latest available, 2026): ~2,083 households and 1,851 ha affected; villagers claimed only ~30% of compensation paid by April 2026, yet mining work reportedly began in April 2026. Not confirmed by an official source.",
         "Official record: R&R benefits and compensation 'will be' provided under the approved R&R policy (Hindalco EC compliance report, Apr–Sep 2025). No paid amounts disclosed.",
         "MP High Court: W.P. 11257/2021 (PIL) pending (last listed Jan 2024); W.P. 9390/2025 challenge to LARR acquisition rejected.",
         "Hindalco owns the block (EMMRL acquisition completed 1 Dec 2025); EMIL's BCMD division is the mine developer. The FY2026 sustainability report notes land, clearances and R&R work under way but reports no disputes."
       ],
-      "impact_text": "Protests or a court order could stop work, delaying first coal (R2) and damaging the group's reputation.",
+      "impact_text": "Protests or a court order could stop work, delaying first coal at Bandha (R2), interrupting income from the operating Amelia mine and damaging the group's reputation.",
       "actions": [
         "Independent audit of compensation and R&R payments; publish progress.",
         "Grievance desk in each affected village with tracked closure times.",
-        "Agree with Hindalco who carries delay cost from land and R&R issues."
+        "Agree with Hindalco who carries delay cost from land and R&R issues.",
+        "Agree with THDC and the district administration a dated plan to clear pending compensation at Amelia."
       ],
       "kri": [
         "% compensation paid",
@@ -359,9 +365,14 @@
         "lcw",
         "bandhaec",
         "hindalcoemmrl",
-        "sr26"
+        "sr26",
+        "lallunov",
+        "navamelia",
+        "puamelia",
+        "pubandha",
+        "icraacml"
       ],
-      "asOf": "18 Dec 2026"
+      "asOf": "22 Dec 2026"
     },
     {
       "id": "R8",
@@ -1063,6 +1074,26 @@
     "spcoal": [
       "S&P Global: India coal import substitution, 1 Sep 2026",
       "https://www.spglobal.com/energy/en/news-research/latest-news/coal/090126-indias-coal-import-substitution-drive-reaches-its-engineering-limits"
+    ],
+    "lallunov": [
+      "Lalluram: Singrauli villagers block mining vehicles, 3 Nov 2026",
+      "https://lalluram.com/mp-singrauli-villagers-anger-against-coal-companies/"
+    ],
+    "navamelia": [
+      "Navabharat: sit-in at THDC's Amelia mine, 27 Oct 2026",
+      "https://navabharat.com/?p=607769"
+    ],
+    "puamelia": [
+      "People's Update: Amelia mine protest, 12 Oct 2026",
+      "https://peoplesupdate.com/singrauli-coal-mine-amilia-women-protest-stop-vehicles-191400"
+    ],
+    "pubandha": [
+      "People's Update: Bandha tree-felling dispute, 21 Sep 2026",
+      "https://peoplesupdate.com/singrauli-coal-block-tree-cutting-displacement-villager-suicide-attempt-163453"
+    ],
+    "icraacml": [
+      "ICRA rating rationale, Amelia Coal Mining, 28 Jan 2026",
+      "https://www.icra.in/Rating/GetRationalReportFilePdf?id=140559"
     ]
   }
 }
