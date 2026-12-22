@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-21",
-  "updatedNote": "Daily refresh 21 Dec 2026: 1 news item added, risk register unchanged",
+  "updated": "2026-12-22",
+  "updatedNote": "Daily refresh 22 Dec 2026: 6 news items added, risk register unchanged",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-22",
+      "title": "No material new developments today",
+      "text": "Added 6 news items. Two are new: ECL will review its mine developer-operator (MDO) contracts after the Chinakuri blast, and a member of the official probe says the MDO model needs scrutiny. One covers Coal Ministry mining-plan rules that took effect on 20 December. Three are older local reports that earlier scans missed: protests by displaced villagers at Bandha (September), Amelia (October) and both sites (November). No risk was re-scored: no order, contract change or long stoppage at an EMIL site was found, and R7 already scores 4 × 4. Watching: the ECL review, because ECL is RCML's customer (R11, R6), the probe report due early January, and whether the Singrauli protests stop work (R7, R2)."
+    },
     {
       "date": "2026-12-21",
       "title": "No material new developments today",
@@ -640,6 +645,26 @@
   },
   "news": [
     {
+      "date": "2026-12-21",
+      "title": "Chinakuri probe member says the MDO model in coal mines needs thorough scrutiny",
+      "source": "The Wire",
+      "url": "https://m.thewire.in/article/labour/mdo-model-in-mines-needs-thorough-scrutiny-says-chinakuri-probe-member",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R11",
+      "why": "One of the two members of the Coal Ministry's panel has questioned the mine developer-operator model itself, which is EMIL's core business, so the panel's report (due early January) could lead to tighter contract or safety terms."
+    },
+    {
+      "date": "2026-12-20",
+      "title": "ECL to review its mine developer-operator contracts and re-audit all its underground mines after the Chinakuri blast",
+      "source": "Business Standard (Reuters)",
+      "url": "https://www.business-standard.com/industry/news/bengal-mine-blast-prompts-review-of-private-mining-contract-safety-audits-126121900973_1.html",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R11",
+      "why": "ECL is the customer of EMIL's Rajmahal (RCML) mining contract in Godda, so a review of its MDO arrangements could bring stricter terms; the only contract ECL has said it will suspend is that of Chinakuri's operator, which is not an EMIL company."
+    },
+    {
       "date": "2026-12-18",
       "title": "Coal Ministry sets up high-level panel to probe the Chinakuri No. 3 blast; report due in 15 days",
       "source": "ThePrint (PTI)",
@@ -730,6 +755,16 @@
       "why": "Stronger coal demand supports volumes at EMIL's mine-developer contracts."
     },
     {
+      "date": "2026-11-25",
+      "title": "New Coal Ministry rules on mining plans and mine closure plans take effect on 20 December 2026",
+      "source": "Powerline",
+      "url": "https://powerline.net.in/news/ministry-of-coal-revises-guidelines-for-mining-and-mine-closure-plans-12839493",
+      "impact": "Low",
+      "effect": "neutral",
+      "risk": "R11",
+      "why": "Sets the approval framework for coal mining and closure plans, which EMIL's coal projects and their mine owners will have to follow for new or revised plans."
+    },
+    {
       "date": "2026-11-06",
       "title": "Hindalco posts record Q2 FY27 profit of ₹7,533 cr; Novelis Oswego normalised",
       "source": "DSIJ",
@@ -738,6 +773,26 @@
       "effect": "positive",
       "risk": "R3",
       "why": "Hindalco is EMIL's largest holding; stronger results support the value backing EMIL's credit."
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Villagers block mining company vehicles in Singrauli; THDC's Amelia mine and the Bandha block both named",
+      "source": "Lalluram",
+      "url": "https://lalluram.com/mp-singrauli-villagers-anger-against-coal-companies/",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R7",
+      "why": "EMIL is mine developer-operator at both sites, so road blockades over roads, power and water can interrupt coal movement and slow Bandha's start; the report does not say how long the blockade lasted."
+    },
+    {
+      "date": "2026-10-27",
+      "title": "Displaced villagers' sit-in disrupts work for a day at THDC's Amelia coal mine",
+      "source": "Navabharat",
+      "url": "https://navabharat.com/?p=607769",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R7",
+      "why": "EMIL's step-down subsidiary ACML runs this mine for THDC, so unresolved compensation claims (a village head says about 270 people) can interrupt an operating, income-earning contract."
     },
     {
       "date": "2026-10-17",
@@ -758,6 +813,16 @@
       "effect": "negative",
       "risk": "R4",
       "why": "EMIL's 51%-owned jewellery arm keeps losing money and is raising more debt and CCDs."
+    },
+    {
+      "date": "2026-09-21",
+      "title": "Bandha coal block: villager in hospital after suicide attempt during tree felling; compensation dispute continues",
+      "source": "MP Breaking News",
+      "url": "https://www.mpbreakingnews.in/singrouli/essel-mining-industries-limited-greenfield-coal-mining-project-bandha-coal-block-tree-felling-protest-11-926225",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R7",
+      "why": "Shows the land and compensation conflict at EMIL's Bandha project is still live; a local leader warned of an agitation to stop mining, though no stoppage was reported."
     },
     {
       "date": "2026-09-01",
