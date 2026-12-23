@@ -2,7 +2,7 @@
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
   "updated": "2026-12-23",
-  "updatedNote": "Daily refresh 23 Dec 2026: 3 news items added, no risks or scores changed",
+  "updatedNote": "Daily refresh 23 Dec 2026: 3 news items added, R10 evidence updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -57,8 +57,8 @@
   "whatsnew": [
     {
       "date": "2026-12-23",
-      "title": "No material new developments today",
-      "text": "Added 3 news items: Aditya Birla Renewables (the buyer of EMIL's renewable business) completed its ₹17,200 cr purchase of Sprng Energy, a coal workers' march in Kolkata called for a halt to mine developer-operator (MDO) mining, and the Calcutta High Court refused an urgent hearing of bail pleas by the Chinakuri operator's directors. No risk was re-scored: no new rating action, court order or incident at an EMIL site was found for EMIL, IGH Holdings or Novel Jewels. Watching: how the Sprng deal changes the debt of Aditya Birla Renewables and the size of EMIL's planned stake (R10), the ECL review of MDO contracts and the Chinakuri probe report due early January (R11, R13), and a villagers' blockade at two other MCL mines in Angul, reported on 14 December, because MCL is also the customer for EMIL's Subhadra project (R2)."
+      "title": "R10 evidence updated; no scores changed",
+      "text": "Added 3 news items: Aditya Birla Renewables (the buyer of EMIL's renewable business) completed its ₹17,200 cr purchase of Sprng Energy, a coal workers' march in Kolkata called for a halt to mine developer-operator (MDO) mining, and the Calcutta High Court refused an urgent hearing of bail pleas by the Chinakuri operator's directors. R10 (renewable transfer) was corrected: NCLT Kolkata sanctioned the scheme on 17 December and only NCLT Mumbai's order is pending, EMIL's ₹500 cr is already invested, and CRISIL's 40–45% stake figure is now marked as possibly too high. Its score stays 3 × 3. No risk was re-scored: no new rating action, court order or incident at an EMIL site was found for EMIL, IGH Holdings or Novel Jewels. Watching: how the Sprng deal changes the debt of Aditya Birla Renewables and the size of EMIL's planned stake (R10), the ECL review of MDO contracts and the Chinakuri probe report due early January (R11, R13), and a villagers' blockade at two other MCL mines in Angul, reported on 14 December, because MCL is also the customer for EMIL's Subhadra project (R2)."
     },
     {
       "date": "2026-12-22",
@@ -456,31 +456,42 @@
       "trend": "flat",
       "horizon": "FY27",
       "owner": "CFO / Company Secretary",
-      "summary": "EMIL is moving its ~156 MW renewables to Aditya Birla Renewables (ABReL) by slump sale and putting in ₹500 crore, and it sold its coal-block company EMMRL to Hindalco. These deals need approvals and change EMIL's cash profile.",
+      "summary": "EMIL is moving its ~156 MW renewables to Aditya Birla Renewables (ABReL) in exchange for shares, has already invested ₹500 crore there (January 2026), and sold its coal-block company EMMRL to Hindalco. NCLT Kolkata sanctioned the renewable transfer on 17 December 2026; NCLT Mumbai's order is still awaited.",
       "evidence": [
-        "Evidence checked 18 Dec 2026; newest source: LiveLaw 17 Oct 2026; no final NCLT order found.",
-        "NCLT Kolkata first-motion order 28 Apr 2026; NCLT Mumbai first motion reported 17 Oct 2026. Appointed date 1 Apr 2025. No final (second-motion) sanction found as of 18 Dec 2026.",
-        "EMIL gets 39,90,75,667 ABReL shares at ₹10.15 each (~₹405 cr) as consideration and will hold 40–45% of ABReL common equity (CRISIL); EMIL also commits ₹500 cr.",
+        "Evidence checked 23 Dec 2026; newest source: Grasim completion filing for Sprng Energy, 22 Dec 2026 (via press).",
+        "NCLT Kolkata sanctioned the scheme on 17 Dec 2026 (Grasim exchange filing of 18 Dec, as reported by Sahi and Tulsian; the order itself was not available to read). NCLT Mumbai's order is still awaited, so the transfer is not yet effective. Appointed date 1 Apr 2025.",
+        "Consideration (scheme document, Dec 2025): 39,90,75,667 ABReL shares at ₹10.15 (~₹405 cr) for EMIL's own assets, plus 9,35,35,000 shares (~₹95 cr) for its subsidiary Electrotherm Renewables.",
+        "EMIL invested ~₹500 cr in ABReL on 21 Jan 2026 for ~49.26 crore equity shares; Grasim's holding fell from 100% to 70.57% (Grasim annual report FY2025-26).",
+        "Planned stake: CRISIL's 40–45% of ABReL common equity (22 Jan 2026) predates Grasim's share purchases of ₹235 cr (Sep 2026) and ₹600 cr (16 Dec 2026), so it may be lower. Our estimate from the filed share counts is about 33% after the scheme; no source has published a new figure, and conversion of GIP's preference shares would reduce it further.",
+        "ABReL is highly geared: total debt/OPBDITA 21.9x and interest coverage 0.9x in FY26 (ICRA, 17 Nov 2026), before it completed the ₹17,200 cr Sprng Energy purchase on 22 Dec 2026 with debt and equity. The split is not published.",
         "EMIL's FY2026 sustainability report still lists ~155 MW of renewables as its own, consistent with the transfer not yet being effective.",
         "Hindalco completed the EMMRL acquisition on 1 Dec 2025 and took over its external debt."
       ],
-      "impact_text": "EMIL swaps steady renewable cash flow for a minority stake; delays in final NCLT sanction or tax treatment could hold up the scheme.",
+      "impact_text": "EMIL swaps steady renewable cash flow for a minority stake in a highly geared company; a delay in NCLT Mumbai's sanction or a tax dispute could hold up the scheme, and new share issues can dilute the stake.",
       "actions": [
-        "Track second-motion hearings and objections from the Regional Director, RoC and tax authorities.",
+        "Track the NCLT Mumbai sanction order and any objections from the Regional Director, RoC and tax authorities.",
         "Ensure arm's-length valuation and audit-committee oversight of group deals."
       ],
       "kri": [
-        "Scheme approval status",
+        "Scheme approval status (NCLT Mumbai pending)",
+        "EMIL's % holding in ABReL",
         "Dividend/cash flow from ABReL stake"
       ],
       "sources": [
+        "ncltkol",
+        "abrelscheme",
+        "grasimar26",
+        "abrelsep26",
+        "abreldec26",
+        "icraabrel",
+        "sprng",
         "nclt",
         "scheme",
         "crisil26",
         "sr26",
         "hindalcoemmrl"
       ],
-      "asOf": "18 Dec 2026"
+      "asOf": "23 Dec 2026"
     },
     {
       "id": "R11",
@@ -668,7 +679,7 @@
       "impact": "Medium",
       "effect": "mixed",
       "risk": "R10",
-      "why": "EMIL is due to become a shareholder in Aditya Birla Renewables when its own renewable business moves there, so it would own part of a much larger company that has taken on debt for this deal; the debt and equity split has not been published."
+      "why": "EMIL already owns shares in Aditya Birla Renewables (₹500 cr invested in January 2026) and is due to receive more when its renewable business moves there, so it part-owns a much larger company that has taken on debt for this deal; the debt and equity split has not been published."
     },
     {
       "date": "2026-12-22",
@@ -1129,6 +1140,34 @@
     "icraacml": [
       "ICRA rating rationale, Amelia Coal Mining, 28 Jan 2026",
       "https://www.icra.in/Rating/GetRationalReportFilePdf?id=140559"
+    ],
+    "ncltkol": [
+      "Grasim filing via Sahi: NCLT Kolkata sanction, 18 Dec 2026",
+      "https://www.sahi.com/news/grasim-industries-secures-nclt-kolkata-sanction-for-aditya-birla-renewables-scheme"
+    ],
+    "abrelscheme": [
+      "Grasim: composite scheme document, Dec 2025",
+      "https://www.grasim.com/Upload/PDF/composite-scheme-of-arrangement-amongst-abrl-20251230.pdf"
+    ],
+    "grasimar26": [
+      "Grasim annual report FY2025-26, statutory reports",
+      "https://www.grasim.com/integrated-annual-report-2025-26/pdf/Statutory-Reports.pdf"
+    ],
+    "abrelsep26": [
+      "Business Standard: ABReL allots 23.15 cr shares to Grasim, 24 Sep 2026",
+      "https://www.business-standard.com/amp/markets/capital-market-news/board-of-aditya-birla-renewables-allots-23-15-cr-equity-shares-to-grasim-industries-126092400177_1.html"
+    ],
+    "abreldec26": [
+      "Multibagg: Grasim ₹600 cr ABReL share allotment, 16 Dec 2026",
+      "https://www.multibagg.ai/market-pulse/articles/grasim-abren-equity-stake-allotment-announcement"
+    ],
+    "icraabrel": [
+      "ICRA rating rationale, Aditya Birla Renewables, 17 Nov 2026",
+      "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/146939"
+    ],
+    "sprng": [
+      "Business Today: Sprng Energy deal completed, 22 Dec 2026",
+      "https://www.businesstoday.in/industry/story/aditya-birla-seals-rs-17200-crore-sprng-energy-deal-its-next-target-is-a-20-gw-plus-renewables-portfolio-575147-2026-12-22"
     ]
   }
 }
