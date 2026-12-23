@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-22",
-  "updatedNote": "Daily refresh 22 Dec 2026: 6 news items added, R7 evidence updated, no scores changed",
+  "updated": "2026-12-23",
+  "updatedNote": "Daily refresh 23 Dec 2026: 3 news items added, no risks or scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-23",
+      "title": "No material new developments today",
+      "text": "Added 3 news items: Aditya Birla Renewables (the buyer of EMIL's renewable business) completed its ₹17,200 cr purchase of Sprng Energy, a coal workers' march in Kolkata called for a halt to mine developer-operator (MDO) mining, and the Calcutta High Court refused an urgent hearing of bail pleas by the Chinakuri operator's directors. No risk was re-scored: no new rating action, court order or incident at an EMIL site was found for EMIL, IGH Holdings or Novel Jewels. Watching: how the Sprng deal changes the debt of Aditya Birla Renewables and the size of EMIL's planned stake (R10), the ECL review of MDO contracts and the Chinakuri probe report due early January (R11, R13), and a villagers' blockade at two other MCL mines in Angul, reported on 14 December, because MCL is also the customer for EMIL's Subhadra project (R2)."
+    },
     {
       "date": "2026-12-22",
       "title": "R7 now covers Amelia; no scores changed",
@@ -655,6 +660,36 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-12-22",
+      "title": "Aditya Birla Renewables completes ₹17,200 cr purchase of Sprng Energy from Shell",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/industry/story/aditya-birla-seals-rs-17200-crore-sprng-energy-deal-its-next-target-is-a-20-gw-plus-renewables-portfolio-575147-2026-12-22",
+      "impact": "Medium",
+      "effect": "mixed",
+      "risk": "R10",
+      "why": "EMIL is due to become a shareholder in Aditya Birla Renewables when its own renewable business moves there, so it would own part of a much larger company that has taken on debt for this deal; the debt and equity split has not been published."
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Coal workers' march ends in Kolkata with a call to halt mining under the MDO and revenue-sharing models",
+      "source": "Millennium Post",
+      "url": "https://www.millenniumpost.in/bengal/coal-workers-foot-march-from-raniganj-culminates-in-kolkata-687985",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R11",
+      "why": "Mine developer-operator (MDO) contracts are EMIL's core business and ECL is one of its customers, so union pressure adds to the scrutiny after the Chinakuri blast; no strike call or Coal India response was reported."
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Calcutta High Court refuses urgent hearing of bail pleas by directors of the Chinakuri mine operator",
+      "source": "LiveLaw",
+      "url": "https://www.livelaw.in/high-court/calcutta-high-court/chinakuri-mine-blast-calcutta-high-court-refuses-urgent-hearing-of-anticipatory-bail-pleas-by-mine-operators-directors-563666",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R13",
+      "why": "EMIL has no part in this case, but it shows that directors of a private mine operator can face personal criminal liability after a serious accident, which matters for EMIL's own mine-operating subsidiaries."
+    },
     {
       "date": "2026-12-21",
       "title": "Chinakuri probe member says the MDO model in coal mines needs thorough scrutiny",
