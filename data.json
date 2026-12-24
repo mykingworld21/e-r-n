@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-23",
-  "updatedNote": "Daily refresh 23 Dec 2026: 3 news items added, R10 evidence updated, no scores changed",
+  "updated": "2026-12-24",
+  "updatedNote": "Daily refresh 24 Dec 2026: 5 news items added, R7 and R13 evidence updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-24",
+      "title": "R7 and R13 evidence updated; no scores changed",
+      "text": "Added 5 news items. Four are new: a Supreme Court petition on the Chinakuri blast, the Coal Minister's statement on private mine operators, ECL's chief on the revenue-sharing model, and Hindalco on its Bandha coal mine. One is an older local report that earlier scans missed: on 10 November Lalluram reported that a 17-year-old died in a house collapse that the family blames on blasting at the Amelia-Bandha coal block, where EMIL's units are the mine developers. Correction: R7 wrongly gave 3 November as its newest source; R7 and R13 now include this report, marked unconfirmed. No risk was re-scored: only one outlet was found reporting the death, with no official cause or company response, so R7 stays 4 × 4 and R13 stays 3 × 2. No new rating action was found for EMIL, IGH Holdings or Novel Jewels. Watching: the inquiry into that death (R7, R13), the Chinakuri probe report due early January and ECL's contract review (R11), and NCLT Mumbai's order on the renewable transfer (R10)."
+    },
     {
       "date": "2026-12-23",
       "title": "R10 evidence updated; no scores changed",
@@ -341,12 +346,14 @@
       "trend": "up",
       "horizon": "Now – FY28",
       "owner": "Mining Services CEO / CSR head",
-      "summary": "The Bandha block in Singrauli affects about 2,083 households on 1,851 ha, including ~808 ha of forest. Villagers dispute compensation and forest-rights decisions, and a public interest case is pending in the MP High Court. At Amelia, the THDC mine run by EMIL's subsidiary ACML, displaced villagers disrupted work and coal transport in October 2026 over unpaid benefits.",
+      "summary": "The Bandha block in Singrauli affects about 2,083 households on 1,851 ha, including ~808 ha of forest. Villagers dispute compensation and forest-rights decisions, and a public interest case is pending in the MP High Court. At Amelia, the THDC mine run by EMIL's subsidiary ACML, displaced villagers disrupted work and coal transport in October 2026 over unpaid benefits. In November 2026 a local outlet reported a teenager's death in a house collapse that the family blames on blasting; this is unconfirmed.",
       "evidence": [
-        "Evidence checked 22 Dec 2026; newest source: Lalluram, 3 Nov 2026 (local press; no official confirmation found).",
+        "Evidence checked 24 Dec 2026; newest source: Lalluram, 10 Nov 2026 (local press; no official confirmation found).",
+        "10 Nov 2026 (Lalluram): a 17-year-old died when a house collapsed; the family blames heavy blasting at the \"Amelia-Bandha\" coal block and delayed compensation and resettlement. Police and the administration were said to be investigating. Only this outlet was found reporting it, with no company response and no official cause.",
         "3 Nov 2026 (Lalluram): villagers blocked mining company vehicles in Singrauli over roads, power and water; the report names both Amelia and the Bandha block. Duration not stated.",
         "27 Oct 2026 (Navabharat): displaced villagers' sit-in at the Amelia mine gate disrupted work all day; a village head said about 270 people had not received full benefits.",
         "12 Oct 2026 (People's Update): protesters stopped coal transport at Amelia. THDC said most villagers had been paid and the rest of the money was deposited with the district administration.",
+        "12 Oct 2026 (Nai Taqat): Bandha villagers said heavy blasting made them fear for their houses, and alleged unpaid compensation. The paper did not verify the claims.",
         "21 Sep 2026 (People's Update): a Bandha villager was taken to hospital after a suicide attempt during tree felling; a local leader warned of an agitation to stop mining. No stoppage was reported.",
         "ICRA (28 Jan 2026): EMIL has a 79.39% economic interest in ACML, which has a 28-year contract to run Amelia for THDC; ACML's FY25 operating income was ₹577.5 cr and PAT ₹44.5 cr.",
         "Land Conflict Watch (latest available, 2026): ~2,083 households and 1,851 ha affected; villagers claimed only ~30% of compensation paid by April 2026, yet mining work reportedly began in April 2026. Not confirmed by an official source.",
@@ -364,7 +371,8 @@
       "kri": [
         "% compensation paid",
         "Open grievances",
-        "Days of work stoppage"
+        "Days of work stoppage",
+        "Outcome of the inquiry into the November 2026 house collapse"
       ],
       "sources": [
         "lcw",
@@ -375,9 +383,11 @@
         "navamelia",
         "puamelia",
         "pubandha",
-        "icraacml"
+        "icraacml",
+        "lalludeath",
+        "naibandha"
       ],
-      "asOf": "22 Dec 2026"
+      "asOf": "24 Dec 2026"
     },
     {
       "id": "R8",
@@ -563,7 +573,8 @@
       "owner": "Head HSE",
       "summary": "EMIL reported zero fatalities and zero lost-time injuries in FY25 and FY26 (one fatality in FY24), but new mines raise exposure. Its climate risk assessment flags changing rainfall (drainage, erosion, water) and rising mine heat.",
       "evidence": [
-        "Evidence checked 18 Dec 2026; newest source: EMIL Sustainability Report FY2026.",
+        "Evidence checked 24 Dec 2026; newest source: Lalluram, 10 Nov 2026 (local press, unconfirmed); newest company source: EMIL Sustainability Report FY2026.",
+        "10 Nov 2026 (Lalluram, unconfirmed): a villager's death in a house collapse is blamed by the family on blasting at the Amelia-Bandha coal block (see R7). It falls after the FY26 safety figures below, and no official cause has been found.",
         "Sustainability report FY2026: 0 fatalities and 0 lost-time injuries in FY26 and FY25; FY24 had 1 fatality and 3 lost-time injuries. Reported unsafe acts/conditions fell from 8,600 to 4,876.",
         "FY2026: climate risk assessment found changing rainfall could affect drainage, water management and erosion at mine sites; rising mine temperatures led to heat-stress measures.",
         "FY2026: Scope 1 emissions down 3.8%, Scope 2 down 7.2%, water withdrawal down 34.8%; net-zero 2050 roadmap prepared.",
@@ -584,9 +595,10 @@
       "sources": [
         "sr26",
         "sr25",
-        "sc2017"
+        "sc2017",
+        "lalludeath"
       ],
-      "asOf": "18 Dec 2026"
+      "asOf": "24 Dec 2026"
     },
     {
       "id": "R14",
@@ -672,6 +684,36 @@
   },
   "news": [
     {
+      "date": "2026-12-23",
+      "title": "Petition in the Supreme Court seeks a judicial or CBI probe of the Chinakuri blast and a nationwide audit of underground coal mines",
+      "source": "LiveLaw",
+      "url": "https://www.livelaw.in/top-stories/chinakuri-mine-explosion-pil-in-supreme-court-seeks-judicial-inquiry-headed-by-former-sc-judge-cbi-probe-563838",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R11",
+      "why": "The petition also asks for closer oversight of privately operated mining, which is EMIL's business; it has only been filed and the court has made no order."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Coal Minister tells the Lok Sabha that private mine operators will not be spared if found responsible for the Chinakuri blast",
+      "source": "UNI",
+      "url": "https://www.uniindia.com/national/chinakuri-mine-disaster-centre/287153",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R13",
+      "why": "It signals stricter accountability for private operators such as EMIL's mining subsidiaries, though no new rule was announced."
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Hindalco calls its Chakla, Bandha and Meenakshi coal mines its \"most impactful development\"",
+      "source": "Business Today",
+      "url": "https://businesstoday.in/magazine/interview/story/this-is-the-time-to-invest-satish-pai-on-hindalcos-growth-plans-575039-2026-12-22",
+      "impact": "Low",
+      "effect": "positive",
+      "risk": "R2",
+      "why": "EMIL is the mine developer at Bandha, so Hindalco's commitment supports the project; the interview gives no date for first coal."
+    },
+    {
       "date": "2026-12-22",
       "title": "Aditya Birla Renewables completes ₹17,200 cr purchase of Sprng Energy from Shell",
       "source": "Business Today",
@@ -700,6 +742,16 @@
       "effect": "negative",
       "risk": "R13",
       "why": "EMIL has no part in this case, but it shows that directors of a private mine operator can face personal criminal liability after a serious accident, which matters for EMIL's own mine-operating subsidiaries."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "ECL chief says management is examining whether the revenue-sharing model used at Chinakuri needs review",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/people/didn-t-have-full-operational-control-at-chinakuri-mine-ecl-cmd-satish-jha-126122101463_1.html",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R11",
+      "why": "ECL is also the customer of EMIL's subsidiary RCML; the remarks were about the revenue-sharing model, no decision was given and RCML was not mentioned."
     },
     {
       "date": "2026-12-21",
@@ -820,6 +872,16 @@
       "effect": "neutral",
       "risk": "R11",
       "why": "Sets the approval framework for coal mining and closure plans, which EMIL's coal projects and their mine owners will have to follow for new or revised plans."
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Local report: 17-year-old dies in house collapse that the family blames on blasting at the Amelia-Bandha coal block",
+      "source": "Lalluram",
+      "url": "https://lalluram.com/singrauli-amilia-bandha-coal-block-blasting-death-devesh-gupta/",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R7",
+      "why": "EMIL's units develop both the Bandha and Amelia mines; if investigators confirm the claim it could bring legal action or limits on blasting, but only one outlet has reported it and it carries no company response."
     },
     {
       "date": "2026-11-06",
@@ -1168,6 +1230,14 @@
     "sprng": [
       "Business Today: Sprng Energy deal completed, 22 Dec 2026",
       "https://www.businesstoday.in/industry/story/aditya-birla-seals-rs-17200-crore-sprng-energy-deal-its-next-target-is-a-20-gw-plus-renewables-portfolio-575147-2026-12-22"
+    ],
+    "lalludeath": [
+      "Lalluram: house collapse death blamed on blasting, 10 Nov 2026",
+      "https://lalluram.com/singrauli-amilia-bandha-coal-block-blasting-death-devesh-gupta/"
+    ],
+    "naibandha": [
+      "Nai Taqat: Bandha blasting and compensation complaints, 12 Oct 2026",
+      "https://naitaaqat.in/singrauli-news-bndha-kol-blk-men-knpnee-kee-mnmanee-ya-jimmedaron-kee-mileebhgt-visthapiton-ne-aandoln-ka-bigul-phoonkne-kee-taiyaree-kee/"
     ]
   }
 }
