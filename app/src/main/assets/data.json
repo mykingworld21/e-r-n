@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-24",
-  "updatedNote": "Daily refresh 24 Dec 2026: 5 news items added, R7 and R13 evidence updated, no scores changed",
+  "updated": "2026-12-25",
+  "updatedNote": "Daily refresh 25 Dec 2026: 2 news items added, R7 and R11 evidence updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-25",
+      "title": "R7 and R11 evidence updated; no scores changed",
+      "text": "No material new developments today. Added 2 news items. One is new: the Calcutta High Court ordered records of the Chinakuri mine blast to be preserved and asked for affidavits on aid to families (next hearing 5 January 2027). The other is an older local report that earlier scans missed: on 23 August Lalluram reported allegations of forest clearing before compensation at Bandha, and a villager's death whose link to the project is unconfirmed. It is now in R7. Correction: R11 still gave 2 December as its newest source; it now includes ECL's 20 December statement that it will review its mine developer-operator contracts. No risk was re-scored: no order, contract change or long stoppage affecting EMIL was found, so R7 stays 4 × 4 and R11 stays 3 × 3. No new rating action was found for EMIL, IGH Holdings or Novel Jewels. Watching: the Chinakuri probe report due early January and ECL's contract review (R11), the reported deaths near Bandha and Amelia (R7, R13), and NCLT Mumbai's order on the renewable transfer (R10)."
+    },
     {
       "date": "2026-12-24",
       "title": "R7 and R13 evidence updated; no scores changed",
@@ -348,13 +353,14 @@
       "owner": "Mining Services CEO / CSR head",
       "summary": "The Bandha block in Singrauli affects about 2,083 households on 1,851 ha, including ~808 ha of forest. Villagers dispute compensation and forest-rights decisions, and a public interest case is pending in the MP High Court. At Amelia, the THDC mine run by EMIL's subsidiary ACML, displaced villagers disrupted work and coal transport in October 2026 over unpaid benefits. In November 2026 a local outlet reported a teenager's death in a house collapse that the family blames on blasting; this is unconfirmed.",
       "evidence": [
-        "Evidence checked 24 Dec 2026; newest source: Lalluram, 10 Nov 2026 (local press; no official confirmation found).",
+        "Evidence checked 25 Dec 2026; newest source: Lalluram, 10 Nov 2026 (local press; no official confirmation found).",
         "10 Nov 2026 (Lalluram): a 17-year-old died when a house collapsed; the family blames heavy blasting at the \"Amelia-Bandha\" coal block and delayed compensation and resettlement. Police and the administration were said to be investigating. Only this outlet was found reporting it, with no company response and no official cause.",
         "3 Nov 2026 (Lalluram): villagers blocked mining company vehicles in Singrauli over roads, power and water; the report names both Amelia and the Bandha block. Duration not stated.",
         "27 Oct 2026 (Navabharat): displaced villagers' sit-in at the Amelia mine gate disrupted work all day; a village head said about 270 people had not received full benefits.",
         "12 Oct 2026 (People's Update): protesters stopped coal transport at Amelia. THDC said most villagers had been paid and the rest of the money was deposited with the district administration.",
         "12 Oct 2026 (Nai Taqat): Bandha villagers said heavy blasting made them fear for their houses, and alleged unpaid compensation. The paper did not verify the claims.",
         "21 Sep 2026 (People's Update): a Bandha villager was taken to hospital after a suicide attempt during tree felling; a local leader warned of an agitation to stop mining. No stoppage was reported.",
+        "23 Aug 2026 (Lalluram): Bandha villagers alleged that roads were being built and forest cleared before compensation and resettlement. The paper also reported the death of a villager after a dispute with company staff, and said no link between the two had been officially confirmed. It names the company as \"Axel Mining\" (Hindi spelling), probably EMIL. Only this outlet was found reporting it, with no company response.",
         "ICRA (28 Jan 2026): EMIL has a 79.39% economic interest in ACML, which has a 28-year contract to run Amelia for THDC; ACML's FY25 operating income was ₹577.5 cr and PAT ₹44.5 cr.",
         "Land Conflict Watch (latest available, 2026): ~2,083 households and 1,851 ha affected; villagers claimed only ~30% of compensation paid by April 2026, yet mining work reportedly began in April 2026. Not confirmed by an official source.",
         "Official record: R&R benefits and compensation 'will be' provided under the approved R&R policy (Hindalco EC compliance report, Apr–Sep 2025). No paid amounts disclosed.",
@@ -385,9 +391,10 @@
         "pubandha",
         "icraacml",
         "lalludeath",
-        "naibandha"
+        "naibandha",
+        "lalluaug"
       ],
-      "asOf": "24 Dec 2026"
+      "asOf": "25 Dec 2026"
     },
     {
       "id": "R8",
@@ -512,9 +519,10 @@
       "trend": "down",
       "horizon": "FY27 – FY30",
       "owner": "Strategy",
-      "summary": "MDO volumes depend on coal owners' output plans. Output has picked up again (Nov 2026 up 4.2%), but new approval rules, state levies and the long-term shift to non-fossil power remain.",
+      "summary": "MDO volumes depend on coal owners' output plans. Output has picked up again (Nov 2026 up 4.2%), but new approval rules, state levies and the long-term shift to non-fossil power remain. After the December 2026 Chinakuri blast, ECL, the customer for EMIL's RCML contract, says it will review its mine developer-operator (MDO) arrangements.",
       "evidence": [
-        "Evidence checked 18 Dec 2026; newest source: Coal output data 2 Dec 2026.",
+        "Evidence checked 25 Dec 2026; newest source: Business Standard/Reuters on ECL's MDO review, 20 Dec 2026.",
+        "20 Dec 2026 (Business Standard/Reuters): ECL's chairman said it will review its MDO arrangements once rescue work at Chinakuri ends, taking the Coal Ministry's inquiry into account. No change to any EMIL contract has been reported.",
         "Ministry of Coal data (2 Dec 2026): Nov 2026 output 96.59 Mt (+4.2%), offtake 94.10 Mt (+9.3%); Apr–Nov 2026 output 636.47 Mt (+2.7%).",
         "S&P Global (1 Sep 2026): FY26 output 1.04 bn t, 0.6% below FY25; imports down as domestic coal substitutes.",
         "Coal India said state levies added ~₹7,000 cr to FY26 costs (Aug 2026)."
@@ -530,9 +538,10 @@
       ],
       "sources": [
         "coalnov",
-        "spcoal"
+        "spcoal",
+        "eclreview"
       ],
-      "asOf": "18 Dec 2026"
+      "asOf": "25 Dec 2026"
     },
     {
       "id": "R12",
@@ -683,6 +692,16 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-12-24",
+      "title": "Calcutta High Court orders Chinakuri mine records preserved and seeks affidavits on ₹99 lakh aid per bereaved family",
+      "source": "LiveLaw",
+      "url": "https://www.livelaw.in/high-court/calcutta-high-court/chinakuri-mine-blast-calcutta-high-court-seeks-affidavits-on-99-lakh-compensation-assurance-for-each-bereaved-family-563945",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R13",
+      "why": "The order covers ECL, the private operator, Coal India and the safety regulator, not EMIL, but it shows the legal exposure a mine developer-operator faces after a serious accident; the next hearing is on 5 January 2027."
+    },
     {
       "date": "2026-12-23",
       "title": "Petition in the Supreme Court seeks a judicial or CBI probe of the Chinakuri blast and a nationwide audit of underground coal mines",
@@ -954,6 +973,16 @@
       "why": "Sets the demand backdrop for EMIL's coal mine-developer contracts."
     },
     {
+      "date": "2026-08-23",
+      "title": "Local report: Bandha villagers allege forest clearing before compensation; a villager's death is also reported, link to the project unconfirmed",
+      "source": "Lalluram",
+      "url": "https://lalluram.com/bandha-coal-block-allegations-forest-clearing-and-spraying-of-chemicals-on-crops-prior-to-compensation/",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R7",
+      "why": "It shows the compensation dispute at Bandha, where EMIL is the mine developer, was already active in August; the paper names the company as \"Axel Mining\" (Hindi spelling), which probably means EMIL, and carries no company response."
+    },
+    {
       "date": "2026-07-31",
       "title": "ICRA reaffirms A1+ on EMIL's ₹1,500 cr commercial paper; flags 0.9x coverage",
       "source": "ICRA",
@@ -1062,16 +1091,6 @@
       "effect": "neutral",
       "risk": "R10",
       "why": "EMIL exits the block ownership but remains mine developer for Hindalco."
-    },
-    {
-      "date": "2025-11-06",
-      "title": "Hindalco slides as Novelis warns of $650 m hit from Oswego fire",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/amp/markets/capital-market-news/hindalco-plunges-as-novelis-warns-of-650-million-cash-flow-impact-from-oswego-plant-fire-125110600816_1.html",
-      "impact": "Medium",
-      "effect": "negative",
-      "risk": "R3",
-      "why": "Shows how one event at Hindalco moves EMIL's collateral value."
     }
   ],
   "sources": {
@@ -1238,6 +1257,14 @@
     "naibandha": [
       "Nai Taqat: Bandha blasting and compensation complaints, 12 Oct 2026",
       "https://naitaaqat.in/singrauli-news-bndha-kol-blk-men-knpnee-kee-mnmanee-ya-jimmedaron-kee-mileebhgt-visthapiton-ne-aandoln-ka-bigul-phoonkne-kee-taiyaree-kee/"
+    ],
+    "lalluaug": [
+      "Lalluram: Bandha forest-clearing and compensation allegations, 23 Aug 2026",
+      "https://lalluram.com/bandha-coal-block-allegations-forest-clearing-and-spraying-of-chemicals-on-crops-prior-to-compensation/"
+    ],
+    "eclreview": [
+      "Business Standard/Reuters: ECL to review MDO contracts, 20 Dec 2026",
+      "https://www.business-standard.com/industry/news/bengal-mine-blast-prompts-review-of-private-mining-contract-safety-audits-126121900973_1.html"
     ]
   }
 }
