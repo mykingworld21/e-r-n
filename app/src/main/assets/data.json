@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-25",
-  "updatedNote": "Daily refresh 25 Dec 2026: 2 news items added, R7 and R11 evidence updated, no scores changed",
+  "updated": "2026-12-26",
+  "updatedNote": "Daily refresh 26 Dec 2026: 3 news items added, R11 evidence updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-26",
+      "title": "R11 evidence updated; no scores changed",
+      "text": "Added 3 news items, all following the Chinakuri mine blast. The Wire, citing The Statesman, reports that Coal India's board has decided to take back administrative control from private mine operators. The Wire also says the official probe has not been asked to examine the operator's contract model. The union HMS plans a protest at Coal India headquarters on 20 January 2027. No risk was re-scored: the board decision traces to one newspaper, we could not open that original report, and no official order or list of affected mines was found, so R11 stays 3 × 3. It would matter because Coal India's subsidiaries ECL and MCL are EMIL's customers. No new rating action was found for EMIL, IGH Holdings or Novel Jewels, and no new incident was found at an EMIL site. Watching: official confirmation of the Coal India decision and whether it covers EMIL's mines (R11, R6, R2), the Chinakuri probe report due early January, the reported deaths near Bandha and Amelia (R7, R13), and NCLT Mumbai's order on the renewable transfer (R10)."
+    },
     {
       "date": "2026-12-25",
       "title": "R7 and R11 evidence updated; no scores changed",
@@ -519,9 +524,11 @@
       "trend": "down",
       "horizon": "FY27 – FY30",
       "owner": "Strategy",
-      "summary": "MDO volumes depend on coal owners' output plans. Output has picked up again (Nov 2026 up 4.2%), but new approval rules, state levies and the long-term shift to non-fossil power remain. After the December 2026 Chinakuri blast, ECL, the customer for EMIL's RCML contract, says it will review its mine developer-operator (MDO) arrangements.",
+      "summary": "MDO volumes depend on coal owners' output plans. Output has picked up again (Nov 2026 up 4.2%), but new approval rules, state levies and the long-term shift to non-fossil power remain. After the December 2026 Chinakuri blast, ECL, the customer for EMIL's RCML contract, says it will review its mine developer-operator (MDO) arrangements. Press reports, not officially confirmed, say Coal India's board wants administrative control back from private operators.",
       "evidence": [
-        "Evidence checked 25 Dec 2026; newest source: Business Standard/Reuters on ECL's MDO review, 20 Dec 2026.",
+        "Evidence checked 26 Dec 2026; newest source: The Wire, 25 Dec 2026 (press; no official Coal India order found).",
+        "25 Dec 2026 (The Wire): the Coal Ministry's inquiry committee has not been asked to examine the Chinakuri contract or the revenue-sharing model, so its report may not settle the future of private operator contracts.",
+        "23 Dec 2026 (The Wire, citing The Statesman): Coal India's board has decided to take back administrative control from private operators. Unconfirmed: both reports trace to one newspaper, and no official order, date or list of mines was found.",
         "20 Dec 2026 (Business Standard/Reuters): ECL's chairman said it will review its MDO arrangements once rescue work at Chinakuri ends, taking the Coal Ministry's inquiry into account. No change to any EMIL contract has been reported.",
         "Ministry of Coal data (2 Dec 2026): Nov 2026 output 96.59 Mt (+4.2%), offtake 94.10 Mt (+9.3%); Apr–Nov 2026 output 636.47 Mt (+2.7%).",
         "S&P Global (1 Sep 2026): FY26 output 1.04 bn t, 0.6% below FY25; imports down as domestic coal substitutes.",
@@ -539,9 +546,11 @@
       "sources": [
         "coalnov",
         "spcoal",
-        "eclreview"
+        "eclreview",
+        "wiremdo",
+        "wireprobe"
       ],
-      "asOf": "25 Dec 2026"
+      "asOf": "26 Dec 2026"
     },
     {
       "id": "R12",
@@ -693,6 +702,26 @@
   },
   "news": [
     {
+      "date": "2026-12-25",
+      "title": "The Wire: the Chinakuri probe panel has not been asked to examine the operator's contract or the revenue-sharing model",
+      "source": "The Wire",
+      "url": "https://m.thewire.in/article/rights/chinakuri-mine-blast-nobody-is-answering-the-questions-that-matter",
+      "impact": "Low",
+      "effect": "neutral",
+      "risk": "R11",
+      "why": "The probe report due in early January may therefore not settle whether private mine operator contracts change, so ECL's own review matters more for EMIL's RCML contract."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Trade union HMS plans a 20 January protest at Coal India headquarters; its demands include opposing the MDO model",
+      "source": "The IndustrialPunch",
+      "url": "https://www.industrialpunch.com/hms-protest-coal-india-chinakuri/",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R11",
+      "why": "It adds to union pressure on Coal India, whose subsidiaries ECL and MCL are EMIL's customers, to cut back the mine developer-operator model; no work stoppage has been announced."
+    },
+    {
       "date": "2026-12-24",
       "title": "Calcutta High Court orders Chinakuri mine records preserved and seeks affidavits on ₹99 lakh aid per bereaved family",
       "source": "LiveLaw",
@@ -701,6 +730,16 @@
       "effect": "negative",
       "risk": "R13",
       "why": "The order covers ECL, the private operator, Coal India and the safety regulator, not EMIL, but it shows the legal exposure a mine developer-operator faces after a serious accident; the next hearing is on 5 January 2027."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Coal India's board has reportedly decided to take back administrative control from private mine operators",
+      "source": "The Wire (citing The Statesman)",
+      "url": "https://m.thewire.in/article/labour/mdo-the-model-behind-workers-deaths-at-the-chinakuri-mine-blast",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R11",
+      "why": "If confirmed and applied to EMIL's contracts with ECL and MCL, it could reduce EMIL's control over how those mines are run; no official order, date or list of mines was found."
     },
     {
       "date": "2026-12-23",
@@ -1061,36 +1100,6 @@
       "effect": "positive",
       "risk": "R2",
       "why": "Rating stable, but CRISIL lists capex overruns and weak profitability as downgrade triggers."
-    },
-    {
-      "date": "2026-01-19",
-      "title": "Orissa High Court rejects customs appeal; ₹13.5 cr demand on EMIL stays set aside",
-      "source": "LiveLaw",
-      "url": "https://www.livelawbiz.com/customs/high-court/orissa-high-court-sustains-iron-ore-export-percentage-determination-on-wmt-basis-from-private-lab-519505",
-      "impact": "Low",
-      "effect": "positive",
-      "risk": "R13",
-      "why": "Legacy iron ore export dispute resolved in EMIL's favour (further appeal possible)."
-    },
-    {
-      "date": "2026-01-01",
-      "title": "Cabinet freezes Vodafone Idea AGR dues at ₹87,695 cr, payable from FY32",
-      "source": "Teqmo / Business Standard",
-      "url": "https://news.teqmocharts.com/2026/01/cabinet-provides-fresh-relief-to.html",
-      "impact": "Medium",
-      "effect": "positive",
-      "risk": "R5",
-      "why": "Reduces near-term failure risk for Vi, an EMIL investee."
-    },
-    {
-      "date": "2025-12-01",
-      "title": "Hindalco completes acquisition of EMIL Mines and Mineral Resources (Bandha block owner)",
-      "source": "Investywise",
-      "url": "https://www.investywise.com/?p=27467",
-      "impact": "Medium",
-      "effect": "neutral",
-      "risk": "R10",
-      "why": "EMIL exits the block ownership but remains mine developer for Hindalco."
     }
   ],
   "sources": {
@@ -1265,6 +1274,14 @@
     "eclreview": [
       "Business Standard/Reuters: ECL to review MDO contracts, 20 Dec 2026",
       "https://www.business-standard.com/industry/news/bengal-mine-blast-prompts-review-of-private-mining-contract-safety-audits-126121900973_1.html"
+    ],
+    "wiremdo": [
+      "The Wire: the MDO model behind the Chinakuri blast, 23 Dec 2026",
+      "https://m.thewire.in/article/labour/mdo-the-model-behind-workers-deaths-at-the-chinakuri-mine-blast"
+    ],
+    "wireprobe": [
+      "The Wire: unanswered questions on Chinakuri, 25 Dec 2026",
+      "https://m.thewire.in/article/rights/chinakuri-mine-blast-nobody-is-answering-the-questions-that-matter"
     ]
   }
 }
