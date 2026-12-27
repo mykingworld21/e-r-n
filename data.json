@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-26",
-  "updatedNote": "Daily refresh 26 Dec 2026: 3 news items added, R11 evidence updated, no scores changed",
+  "updated": "2026-12-27",
+  "updatedNote": "Daily refresh 27 Dec 2026: 5 news items added, R2 and R11 evidence updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-27",
+      "title": "R2 and R11 evidence updated; no scores changed",
+      "text": "No material new developments in the last three days. Added 5 news items. Three are new: a coal industry body on who must staff private-operator mines, a Grasim borrowing plan of up to ₹1,380 cr, and gold's fall from its January peak. Two are from November and were missed by earlier scans. Correction: R2 still said first coal at Bandha was expected in late FY27 or early FY28. Hindalco's managing director said on 6 November that it should come in the second half of FY28 (October 2027 – March 2028), and R2 now says so. R2 also overstated Subhadra's delay as about two years; the sources support at least one year. The other November item is the Coal Ministry's approval of the revised plan for the Amelia mine. No risk was re-scored: R2 stays 5 × 4 because that score already assumes delay, CRISIL already allowed for the mines becoming operational by FY28, and no cost overrun or penalty was reported. R11 stays 3 × 3 because no Coal India order or contract change was found. No new rating action was found for EMIL, IGH Holdings or Novel Jewels, and no new incident at an EMIL site. Watching: any further slip at Bandha or a new date for Subhadra (R2), official confirmation of the reported Coal India decision on private operators and the Chinakuri probe report due early January (R11), the reported deaths near Bandha and Amelia (R7, R13), and NCLT Mumbai's order on the renewable transfer (R10)."
+    },
     {
       "date": "2026-12-26",
       "title": "R11 evidence updated; no scores changed",
@@ -177,13 +182,14 @@
       "trend": "up",
       "horizon": "FY27 – FY29",
       "owner": "Mining Services CEO",
-      "summary": "About ₹4,500–5,000 crore is being spent on the Bandha (Hindalco) and Subhadra/Angul (MCL) mine-developer contracts. Revenue starts only at first coal, now expected late FY27 or early FY28.",
+      "summary": "About ₹4,500–5,000 crore is being spent on the Bandha (Hindalco) and Subhadra/Angul (MCL) mine-developer contracts. Revenue starts only at first coal. Hindalco now expects first coal at Bandha in the second half of FY28 (October 2027 – March 2028); no newer date was found for Subhadra.",
       "evidence": [
-        "Evidence checked 18 Dec 2026; newest source: ICRA 31 Jul 2026; Bandha compliance report (Sep 2025 period).",
-        "CRISIL: capex of ₹4,500–5,000 cr over FY26–FY29 for ACML, SCML and BCMD; coal extraction at Bandha and Angul expected late FY27 or early FY28. Long gestation, approvals and milestones are monitorable.",
+        "Evidence checked 27 Dec 2026; newest source: Hindalco Q2 FY27 earnings call, 6 Nov 2026 (third-party transcript; the exchange copy could not be opened).",
+        "6 Nov 2026 (Hindalco earnings call): the managing director said the first box cut at Bandha is done, the stripping ratio is high, and first coal should come \"towards the second half of the next financial year\", i.e. H2 FY28. In August 2026 Hindalco had spoken of the middle of FY28. Business Standard (8 Nov 2026) reported mid-2027 for both Bandha and Chakla, which differs from the transcript.",
+        "CRISIL (22 Jan 2026): capex of ₹4,500–5,000 cr over FY26–FY29 for ACML, SCML and BCMD; it then expected coal extraction at Bandha and Angul to start in late FY27 or early FY28, with both mines operational by FY28. Long gestation, approvals and milestones are monitorable.",
         "ICRA: greenfield coal projects of about ₹4,600 cr carry execution risk; debt to rise during capex.",
         "Bandha: Stage-II forest clearance 30 Apr 2025, consent to operate for initial mine development 5 Sep 2025; mine was pre-commissioning with no coal output as of Sep 2025 (Hindalco EC compliance report).",
-        "MCL said in Jun 2025 that Subhadra would start by end FY2025-26; CRISIL's Jan 2026 view of late FY27/early FY28 implies about two years' slippage. No newer public SCML timeline found."
+        "MCL said in Jun 2025 that Subhadra would start by end FY2025-26; CRISIL's Jan 2026 view of late FY27/early FY28 implies at least a year's slippage. No newer public SCML timeline found."
       ],
       "impact_text": "Each year of delay adds interest during construction with no revenue, and can trigger a CRISIL downgrade (its stated trigger is significant time or cost overruns).",
       "actions": [
@@ -202,9 +208,11 @@
         "icra26",
         "bandhaec",
         "mcl",
-        "sr26"
+        "sr26",
+        "hincall",
+        "hinbs"
       ],
-      "asOf": "18 Dec 2026"
+      "asOf": "27 Dec 2026"
     },
     {
       "id": "R3",
@@ -526,7 +534,8 @@
       "owner": "Strategy",
       "summary": "MDO volumes depend on coal owners' output plans. Output has picked up again (Nov 2026 up 4.2%), but new approval rules, state levies and the long-term shift to non-fossil power remain. After the December 2026 Chinakuri blast, ECL, the customer for EMIL's RCML contract, says it will review its mine developer-operator (MDO) arrangements. Press reports, not officially confirmed, say Coal India's board wants administrative control back from private operators.",
       "evidence": [
-        "Evidence checked 26 Dec 2026; newest source: The Wire, 25 Dec 2026 (press; no official Coal India order found).",
+        "Evidence checked 27 Dec 2026; newest source: PTI in Business Standard, 26 Dec 2026 (press; no official Coal India order found).",
+        "26 Dec 2026 (PTI): the Coal Producers Association chairman said Coal India subsidiaries' tenders for reopening old mines made the private operator supply the manpower, while the mine safety regulator (DGMS) has directed that this duty stays with the mine owner. No change to any contract was reported.",
         "25 Dec 2026 (The Wire): the Coal Ministry's inquiry committee has not been asked to examine the Chinakuri contract or the revenue-sharing model, so its report may not settle the future of private operator contracts.",
         "23 Dec 2026 (The Wire, citing The Statesman): Coal India's board has decided to take back administrative control from private operators. Unconfirmed: both reports trace to one newspaper, and no official order, date or list of mines was found.",
         "20 Dec 2026 (Business Standard/Reuters): ECL's chairman said it will review its MDO arrangements once rescue work at Chinakuri ends, taking the Coal Ministry's inquiry into account. No change to any EMIL contract has been reported.",
@@ -548,9 +557,10 @@
         "spcoal",
         "eclreview",
         "wiremdo",
-        "wireprobe"
+        "wireprobe",
+        "ptisafety"
       ],
-      "asOf": "26 Dec 2026"
+      "asOf": "27 Dec 2026"
     },
     {
       "id": "R12",
@@ -701,6 +711,36 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-12-26",
+      "title": "Coal industry body says Coal India tenders conflict with the safety regulator on who must staff private-operator mines",
+      "source": "Business Standard/PTI",
+      "url": "https://www.business-standard.com/industry/news/safety-concerns-shadow-india-s-1-100-mt-coal-production-target-for-2027-126122600154_1.html",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R11",
+      "why": "ECL and MCL, both Coal India companies, are customers of EMIL's mines, so clearer rules on who supplies statutory staff could change what its contracts require; no contract change is reported."
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Grasim to raise up to ₹1,380 cr from the Asian Development Bank through debentures",
+      "source": "Business Standard/PTI",
+      "url": "https://www.business-standard.com/companies/news/grasim-industries-plans-to-raise-up-to-1-380-crore-from-adb-via-ncd-issue-126122600317_1.html",
+      "impact": "Low",
+      "effect": "neutral",
+      "risk": "R3",
+      "why": "Grasim is one of EMIL's key shareholdings; the borrowing adds debt there but does not involve EMIL directly."
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Gold ends 2026 about 29% below its January peak after two US rate rises",
+      "source": "The Siasat Daily",
+      "url": "https://siasat.com/record-in-jan-slump-by-dec-how-gold-performed-in-2026-in-hyderabad-3603310",
+      "impact": "Low",
+      "effect": "mixed",
+      "risk": "R4",
+      "why": "Cheaper gold can bring buyers back to EMIL's jewellery business Indriya, but it can also cut the value of any stock that is not hedged."
+    },
     {
       "date": "2026-12-25",
       "title": "The Wire: the Chinakuri probe panel has not been asked to examine the operator's contract or the revenue-sharing model",
@@ -942,6 +982,16 @@
       "why": "EMIL's units develop both the Bandha and Amelia mines; if investigators confirm the claim it could bring legal action or limits on blasting, but only one outlet has reported it and it carries no company response."
     },
     {
+      "date": "2026-11-09",
+      "title": "Coal Ministry approves the revised mining and closure plans for THDC's Amelia mine at 5.6 Mt a year",
+      "source": "Industrial Punch",
+      "url": "https://www.industrialpunch.com/cmpdi-amelia-coal-mine-plan/",
+      "impact": "Low",
+      "effect": "positive",
+      "risk": "R6",
+      "why": "EMIL's subsidiary ACML runs the Amelia mine for THDC, so an approved plan supports a mine that already earns income for EMIL."
+    },
+    {
       "date": "2026-11-06",
       "title": "Hindalco posts record Q2 FY27 profit of ₹7,533 cr; Novelis Oswego normalised",
       "source": "DSIJ",
@@ -950,6 +1000,16 @@
       "effect": "positive",
       "risk": "R3",
       "why": "Hindalco is EMIL's largest holding; stronger results support the value backing EMIL's credit."
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Hindalco's managing director says first coal at Bandha should come in the second half of FY28",
+      "source": "Hindalco Q2 FY27 earnings call (transcript, StockAnalysis)",
+      "url": "https://stockanalysis.com/quote/bom/500440/transcripts/707954-q2-26-27/",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R2",
+      "why": "EMIL is the mine developer at Bandha, so later first coal means later revenue while interest on project debt keeps building."
     },
     {
       "date": "2026-11-03",
@@ -1050,56 +1110,6 @@
       "effect": "mixed",
       "risk": "R5",
       "why": "Group is backing Vi through Suryaja Investments, not EMIL, but shows continued group commitment."
-    },
-    {
-      "date": "2026-04-28",
-      "title": "NCLT Kolkata first-motion order for EMIL's renewable slump sale",
-      "source": "LiveLaw",
-      "url": "https://www.livelawbiz.com/company-law/nclt/nclt-mumbai-allows-first-motion-transfer-of-essel-minings-renewable-energy-business-to-aditya-birla-renewables-555160",
-      "impact": "Low",
-      "effect": "neutral",
-      "risk": "R10",
-      "why": "Restructuring step under way."
-    },
-    {
-      "date": "2026-04-15",
-      "title": "Bandha coal block: mining work reportedly begins before compensation is complete",
-      "source": "Land Conflict Watch",
-      "url": "https://www.landconflictwatch.org/conflicts/coal-mining-displacement-and-forest-rights-contestations-around-the-bandha-coal-block-in-singrauli",
-      "impact": "High",
-      "effect": "negative",
-      "risk": "R7",
-      "why": "Raises the risk of protests or court orders stopping EMIL's MDO work at Bandha. Exact date not given by the source (April 2026)."
-    },
-    {
-      "date": "2026-04-09",
-      "title": "ICRA reaffirms Novel Jewels at A (Stable); 9M FY26 loss ₹332 cr",
-      "source": "ICRA",
-      "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=142267",
-      "impact": "Medium",
-      "effect": "negative",
-      "risk": "R4",
-      "why": "Jewellery venture still burning cash that EMIL helps fund."
-    },
-    {
-      "date": "2026-02-16",
-      "title": "CARE reaffirms A1+ for EMIL's investment arm IGH Holdings; CP limit raised to ₹4,000 cr",
-      "source": "CARE Ratings",
-      "url": "https://www.careratings.com/upload/CompanyFiles/PR/202602130254_IGH_Holdings_Private_Limited.pdf",
-      "impact": "Medium",
-      "effect": "mixed",
-      "risk": "R1",
-      "why": "Holdings worth ~₹50,647 cr back EMIL, but IGH's income does not cover its interest."
-    },
-    {
-      "date": "2026-01-22",
-      "title": "CRISIL reaffirms EMIL at AA-/Stable and A1+",
-      "source": "CRISIL Ratings",
-      "url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/EsselMiningandIndustriesLimited_January%2022_%202026_RR_387532.html",
-      "impact": "High",
-      "effect": "positive",
-      "risk": "R2",
-      "why": "Rating stable, but CRISIL lists capex overruns and weak profitability as downgrade triggers."
     }
   ],
   "sources": {
@@ -1282,6 +1292,18 @@
     "wireprobe": [
       "The Wire: unanswered questions on Chinakuri, 25 Dec 2026",
       "https://m.thewire.in/article/rights/chinakuri-mine-blast-nobody-is-answering-the-questions-that-matter"
+    ],
+    "hincall": [
+      "Hindalco Q2 FY27 earnings call transcript, 6 Nov 2026",
+      "https://stockanalysis.com/quote/bom/500440/transcripts/707954-q2-26-27/"
+    ],
+    "hinbs": [
+      "Business Standard: Hindalco on coal supply and new mines, 8 Nov 2026",
+      "https://www.business-standard.com/companies/news/hindalco-flags-coal-shortage-expects-5-rise-in-aluminium-production-costs-126110800282_1.html"
+    ],
+    "ptisafety": [
+      "Business Standard/PTI: mine safety and coal target, 26 Dec 2026",
+      "https://www.business-standard.com/industry/news/safety-concerns-shadow-india-s-1-100-mt-coal-production-target-for-2027-126122600154_1.html"
     ]
   }
 }
