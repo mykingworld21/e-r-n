@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-27",
-  "updatedNote": "Daily refresh 27 Dec 2026: 5 news items added, R2 and R11 evidence updated, no scores changed",
+  "updated": "2026-12-28",
+  "updatedNote": "Daily refresh 28 Dec 2026: 3 news items added, R2, R11 and R12 evidence updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-28",
+      "title": "R2, R11 and R12 evidence updated; no scores changed",
+      "text": "No material new developments in the last three days. Added 3 news items. One is new: Business Standard reports that contractors produce about two-thirds of Coal India's output, and over 80% at ECL and MCL, both EMIL customers. Two are older items that earlier scans missed: MCL's draft prospectus of 31 August, and a year-end rise in molybdenum prices. Correction to R2: MCL's own documents show that in August 2026 Subhadra was still obtaining land and approvals, and that its coal handling plant is due only in FY2029-30. They give no first-coal date. Correction to R12: it relied on a June price and described all ferro alloy prices as weak. Molybdenum prices have since risen sharply, so the title, summary and evidence now say so. No risk was re-scored: R2 stays 5 × 4 because that score already assumes delay and no new slippage, cost or penalty was stated. R11 stays 3 × 3 because no Coal India order or change to an EMIL contract was found. R12 stays 2 × 3 because the unit is a small share of earnings and higher prices cut both ways. No new rating action was found for EMIL, IGH Holdings or Novel Jewels, and no new incident at an EMIL site. Watching: a first-coal date for Subhadra (R2), official confirmation of the reported Coal India decision on private operators and the Chinakuri probe report due early January (R11), the reported deaths near Bandha and Amelia (R7, R13), and NCLT Mumbai's order on the renewable transfer (R10)."
+    },
     {
       "date": "2026-12-27",
       "title": "R2 and R11 evidence updated; no scores changed",
@@ -182,14 +187,16 @@
       "trend": "up",
       "horizon": "FY27 – FY29",
       "owner": "Mining Services CEO",
-      "summary": "About ₹4,500–5,000 crore is being spent on the Bandha (Hindalco) and Subhadra/Angul (MCL) mine-developer contracts. Revenue starts only at first coal. Hindalco now expects first coal at Bandha in the second half of FY28 (October 2027 – March 2028); no newer date was found for Subhadra.",
+      "summary": "About ₹4,500–5,000 crore is being spent on the Bandha (Hindalco) and Subhadra/Angul (MCL) mine-developer contracts. Revenue starts only at first coal. Hindalco now expects first coal at Bandha in the second half of FY28 (October 2027 – March 2028); no newer first-coal date was found for Subhadra, where MCL was still obtaining land and approvals in August 2026.",
       "evidence": [
-        "Evidence checked 27 Dec 2026; newest source: Hindalco Q2 FY27 earnings call, 6 Nov 2026 (third-party transcript; the exchange copy could not be opened).",
+        "Evidence checked 28 Dec 2026; newest sources: Hindalco Q2 FY27 earnings call, 6 Nov 2026 (third-party transcript) for Bandha; MCL draft prospectus, 31 Aug 2026, for Subhadra.",
         "6 Nov 2026 (Hindalco earnings call): the managing director said the first box cut at Bandha is done, the stripping ratio is high, and first coal should come \"towards the second half of the next financial year\", i.e. H2 FY28. In August 2026 Hindalco had spoken of the middle of FY28. Business Standard (8 Nov 2026) reported mid-2027 for both Bandha and Chakla, which differs from the transcript.",
+        "31 Aug 2026 (MCL draft prospectus): Subhadra (25 Mt a year) is still an ongoing project where land and statutory approvals are being obtained in stages. Its permanent coal handling plant is expected only in FY2029-30. No first-coal date is given; coal can start before that plant, but moving large volumes may be harder without it.",
+        "MCL annual report FY2025-26: no land was taken into possession at Subhadra during the year; the groundwater clearance came on 19 Dec 2025.",
         "CRISIL (22 Jan 2026): capex of ₹4,500–5,000 cr over FY26–FY29 for ACML, SCML and BCMD; it then expected coal extraction at Bandha and Angul to start in late FY27 or early FY28, with both mines operational by FY28. Long gestation, approvals and milestones are monitorable.",
         "ICRA: greenfield coal projects of about ₹4,600 cr carry execution risk; debt to rise during capex.",
         "Bandha: Stage-II forest clearance 30 Apr 2025, consent to operate for initial mine development 5 Sep 2025; mine was pre-commissioning with no coal output as of Sep 2025 (Hindalco EC compliance report).",
-        "MCL said in Jun 2025 that Subhadra would start by end FY2025-26; CRISIL's Jan 2026 view of late FY27/early FY28 implies at least a year's slippage. No newer public SCML timeline found."
+        "MCL said in Jun 2025 that Subhadra would start by end FY2025-26; CRISIL's Jan 2026 view of late FY27/early FY28 implies at least a year's slippage. No newer first-coal date was found in MCL's 2026 documents."
       ],
       "impact_text": "Each year of delay adds interest during construction with no revenue, and can trigger a CRISIL downgrade (its stated trigger is significant time or cost overruns).",
       "actions": [
@@ -210,9 +217,11 @@
         "mcl",
         "sr26",
         "hincall",
-        "hinbs"
+        "hinbs",
+        "mcldrhp",
+        "mclar26"
       ],
-      "asOf": "27 Dec 2026"
+      "asOf": "28 Dec 2026"
     },
     {
       "id": "R3",
@@ -534,11 +543,12 @@
       "owner": "Strategy",
       "summary": "MDO volumes depend on coal owners' output plans. Output has picked up again (Nov 2026 up 4.2%), but new approval rules, state levies and the long-term shift to non-fossil power remain. After the December 2026 Chinakuri blast, ECL, the customer for EMIL's RCML contract, says it will review its mine developer-operator (MDO) arrangements. Press reports, not officially confirmed, say Coal India's board wants administrative control back from private operators.",
       "evidence": [
-        "Evidence checked 27 Dec 2026; newest source: PTI in Business Standard, 26 Dec 2026 (press; no official Coal India order found).",
+        "Evidence checked 28 Dec 2026; newest source: Business Standard, 27 Dec 2026 (press; no official Coal India order found).",
+        "27 Dec 2026 (Business Standard): contractors produced 67% of Coal India's FY26 output, including 82.9% at ECL and 82.2% at MCL, both EMIL customers. This covers all contract mining, not only MDO mines. It shows how hard a quick return to in-house mining would be. No contract change was reported.",
         "26 Dec 2026 (PTI): the Coal Producers Association chairman said Coal India subsidiaries' tenders for reopening old mines made the private operator supply the manpower, while the mine safety regulator (DGMS) has directed that this duty stays with the mine owner. No change to any contract was reported.",
         "25 Dec 2026 (The Wire): the Coal Ministry's inquiry committee has not been asked to examine the Chinakuri contract or the revenue-sharing model, so its report may not settle the future of private operator contracts.",
         "23 Dec 2026 (The Wire, citing The Statesman): Coal India's board has decided to take back administrative control from private operators. Unconfirmed: both reports trace to one newspaper, and no official order, date or list of mines was found.",
-        "20 Dec 2026 (Business Standard/Reuters): ECL's chairman said it will review its MDO arrangements once rescue work at Chinakuri ends, taking the Coal Ministry's inquiry into account. No change to any EMIL contract has been reported.",
+        "20 Dec 2026 (Business Standard/Reuters): ECL's chairman said it will review its MDO arrangements once rescue work at Chinakuri ends, taking the Coal Ministry's inquiry into account. ECL is also seeking to suspend the contract of the Chinakuri operator, which is not an EMIL company. No change to any EMIL contract has been reported.",
         "Ministry of Coal data (2 Dec 2026): Nov 2026 output 96.59 Mt (+4.2%), offtake 94.10 Mt (+9.3%); Apr–Nov 2026 output 636.47 Mt (+2.7%).",
         "S&P Global (1 Sep 2026): FY26 output 1.04 bn t, 0.6% below FY25; imports down as domestic coal substitutes.",
         "Coal India said state levies added ~₹7,000 cr to FY26 costs (Aug 2026)."
@@ -558,23 +568,26 @@
         "eclreview",
         "wiremdo",
         "wireprobe",
-        "ptisafety"
+        "ptisafety",
+        "bscontract"
       ],
-      "asOf": "27 Dec 2026"
+      "asOf": "28 Dec 2026"
     },
     {
       "id": "R12",
-      "title": "Ferro alloy prices weak (Vapi plant)",
+      "title": "Ferro alloy price swings and weak demand (Vapi plant)",
       "category": "Market",
       "impact": 2,
       "likelihood": 3,
       "trend": "flat",
       "horizon": "FY27",
       "owner": "Ferro Alloys head",
-      "summary": "The Noble Ferro Alloys unit makes ferro vanadium and ferro molybdenum. Prices and demand were soft in 2026, with cheaper Chinese material.",
+      "summary": "The Noble Ferro Alloys unit makes ferro vanadium and ferro molybdenum. Ferro vanadium demand was soft in 2026, while molybdenum prices rose sharply towards year-end, which lifts both selling prices and raw material costs.",
       "evidence": [
-        "Evidence checked 18 Dec 2026; newest source: BigMint 17 Jun 2026 (no newer public price found).",
-        "BigMint (17 Jun 2026, latest found): Indian ferro vanadium ~₹13.98 lakh/t, weak demand, falling vanadium pentoxide; Chinese prices falling.",
+        "Evidence checked 28 Dec 2026; newest source: Shanghai Metals Market, 18 Dec 2026 (international and Chinese prices; no current Indian price could be opened).",
+        "18 Dec 2026 (Shanghai Metals Market): Chinese ferro molybdenum averaged 342,500 yuan/t, up about 38% since the start of 2026. Molybdenum oxide, its raw material, was at $37–38/lb in Busan and Rotterdam. Supply is expected to stay short into Q1 2027.",
+        "ChemAnalyst (Q3 2026): Indian ferro vanadium was about $13,156/t in September 2026, with weaker buying by steel mills in August and September.",
+        "BigMint (17 Jun 2026): Indian ferro vanadium ~₹13.98 lakh/t, weak demand, falling vanadium pentoxide; Chinese prices falling.",
         "EMIL Sustainability Report FY2026: ferro alloys market described as volatile; FeV and FeMo now BIS-certified."
       ],
       "impact_text": "Small share of earnings, but margin swings add to volatility.",
@@ -586,9 +599,11 @@
       ],
       "sources": [
         "bigmint",
-        "sr26"
+        "sr26",
+        "smmmoly",
+        "chemfev"
       ],
-      "asOf": "18 Dec 2026"
+      "asOf": "28 Dec 2026"
     },
     {
       "id": "R13",
@@ -711,6 +726,16 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-12-27",
+      "title": "Contractors produce about two-thirds of Coal India's output, and over 80% at ECL and MCL",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/at-five-of-seven-coal-india-arms-80-of-output-is-from-private-miners-126122700634_1.html",
+      "impact": "Low",
+      "effect": "mixed",
+      "risk": "R11",
+      "why": "ECL and MCL are EMIL's customers; their heavy reliance on contractors makes a quick move away from private operators harder, but also keeps the model under scrutiny after the Chinakuri blast."
+    },
     {
       "date": "2026-12-26",
       "title": "Coal industry body says Coal India tenders conflict with the safety regulator on who must staff private-operator mines",
@@ -902,6 +927,16 @@
       "why": "Moves the planned transfer of EMIL's renewable assets to Aditya Birla Renewables a step closer; it completes only after NCLT Mumbai sanctions it."
     },
     {
+      "date": "2026-12-18",
+      "title": "Molybdenum prices climb at year-end; supply shortage expected to last into Q1 2027",
+      "source": "Shanghai Metals Market",
+      "url": "https://news.metal.com/newscontent/52KPPRWJUXWCROCRQO4EKT22GUSSKRH2K45TFUY-smm-analysismolybdenum-prices-surged-over-45-at-year-end-can-the-supply-shortage-persist-into-q1",
+      "impact": "Low",
+      "effect": "mixed",
+      "risk": "R12",
+      "why": "EMIL's Vapi unit makes ferro molybdenum, so higher prices lift sales value but also raw material cost and working capital."
+    },
+    {
       "date": "2026-12-17",
       "title": "Novelis casts first ingots at its 600 kt Bay Minette, Alabama plant; commercial output planned for Q2 2027",
       "source": "FinScans (Novelis release)",
@@ -1072,6 +1107,16 @@
       "why": "Sets the demand backdrop for EMIL's coal mine-developer contracts."
     },
     {
+      "date": "2026-08-31",
+      "title": "MCL draft prospectus: Subhadra mine still obtaining land and approvals; coal handling plant due in FY2029-30",
+      "source": "Mahanadi Coalfields draft prospectus",
+      "url": "https://www.mahanadicoal.in/ipo/Mahanadi%20Coalfields%20Limited%20-%20Draft%20Red%20Herring%20Prospectus%2001092026.pdf",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R2",
+      "why": "EMIL's subsidiary SCML is the mine developer at Subhadra, so slow land, approvals or coal handling facilities could delay its revenue."
+    },
+    {
       "date": "2026-08-23",
       "title": "Local report: Bandha villagers allege forest clearing before compensation; a villager's death is also reported, link to the project unconfirmed",
       "source": "Lalluram",
@@ -1080,36 +1125,6 @@
       "effect": "negative",
       "risk": "R7",
       "why": "It shows the compensation dispute at Bandha, where EMIL is the mine developer, was already active in August; the paper names the company as \"Axel Mining\" (Hindi spelling), which probably means EMIL, and carries no company response."
-    },
-    {
-      "date": "2026-07-31",
-      "title": "ICRA reaffirms A1+ on EMIL's ₹1,500 cr commercial paper; flags 0.9x coverage",
-      "source": "ICRA",
-      "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/144774",
-      "impact": "High",
-      "effect": "mixed",
-      "risk": "R1",
-      "why": "Rating held, but ICRA names coal capex, diamond project and Novel Jewels as concerns."
-    },
-    {
-      "date": "2026-06-17",
-      "title": "Indian ferro vanadium prices stay muted as buyers resist",
-      "source": "BigMint",
-      "url": "https://www.bigmint.co/insights/detail/india-ferro-vanadium-prices-stay-muted-as-buyers-resist-fresh-inventory-build-up-760874",
-      "impact": "Low",
-      "effect": "negative",
-      "risk": "R12",
-      "why": "Weak pricing for EMIL's Vapi ferro alloys unit."
-    },
-    {
-      "date": "2026-06-12",
-      "title": "Aditya Birla Group to put ₹4,730 cr into Vodafone Idea via warrants",
-      "source": "Business Today",
-      "url": "https://www.businesstoday.in/latest/corporate/story/aditya-birla-group-to-infuse-rs-4730-crore-into-vodafone-idea-report-536519-2026-06-12",
-      "impact": "Medium",
-      "effect": "mixed",
-      "risk": "R5",
-      "why": "Group is backing Vi through Suryaja Investments, not EMIL, but shows continued group commitment."
     }
   ],
   "sources": {
@@ -1304,6 +1319,26 @@
     "ptisafety": [
       "Business Standard/PTI: mine safety and coal target, 26 Dec 2026",
       "https://www.business-standard.com/industry/news/safety-concerns-shadow-india-s-1-100-mt-coal-production-target-for-2027-126122600154_1.html"
+    ],
+    "mcldrhp": [
+      "Mahanadi Coalfields draft prospectus, 31 Aug 2026",
+      "https://www.mahanadicoal.in/ipo/Mahanadi%20Coalfields%20Limited%20-%20Draft%20Red%20Herring%20Prospectus%2001092026.pdf"
+    ],
+    "mclar26": [
+      "Mahanadi Coalfields annual report FY2025-26",
+      "https://www.mahanadicoal.in/Financial/MCL-%20Annual%20report-2025-26%2018092026.pdf"
+    ],
+    "bscontract": [
+      "Business Standard: Coal India output from contractors, 27 Dec 2026",
+      "https://www.business-standard.com/industry/news/at-five-of-seven-coal-india-arms-80-of-output-is-from-private-miners-126122700634_1.html"
+    ],
+    "smmmoly": [
+      "Shanghai Metals Market: molybdenum price analysis, 18 Dec 2026",
+      "https://news.metal.com/newscontent/52KPPRWJUXWCROCRQO4EKT22GUSSKRH2K45TFUY-smm-analysismolybdenum-prices-surged-over-45-at-year-end-can-the-supply-shortage-persist-into-q1"
+    ],
+    "chemfev": [
+      "ChemAnalyst: ferro vanadium prices, Q3 2026",
+      "https://www.chemanalyst.com/Pricing-data/ferro-vanadium-3078"
     ]
   }
 }
