@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-28",
-  "updatedNote": "Daily refresh 28 Dec 2026: 3 news items added, R2, R11 and R12 evidence updated, no scores changed",
+  "updated": "2026-12-29",
+  "updatedNote": "Daily refresh 29 Dec 2026: 4 news items added, R2 evidence updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-29",
+      "title": "R2 evidence updated; no scores changed",
+      "text": "No material new developments today. Added 4 news items. Three are new: record one-day coal deliveries to power plants, a court ruling against a director of the Chinakuri mine operator (not an EMIL company), and Vodafone Idea's best month for active users in eight years. The fourth is a November document that earlier scans missed. Correction to R2: it relied on MCL's draft prospectus of 31 August, but MCL issued its final prospectus on 23 November. The final version says the same about Subhadra: land and approvals are still being obtained, the coal handling plant is due in FY2029-30, and no first-coal date is given. R2 stays 5 × 4 because nothing about the project has changed. No other risk was changed: no Coal India order or change to an EMIL contract was found, no new rating action was found for EMIL, IGH Holdings or Novel Jewels, and no new incident was found at an EMIL site. THDC's website shows the Amelia mine produced 0.58 Mt in November and 2.90 Mt from April to November 2026, so the October protests do not appear to have caused a long stoppage. Watching: a first-coal date for Subhadra (R2), official confirmation of the reported Coal India decision on private operators and the Chinakuri probe report due early January (R11), the reported deaths near Bandha and Amelia (R7, R13), and NCLT Mumbai's order on the renewable transfer (R10)."
+    },
     {
       "date": "2026-12-28",
       "title": "R2, R11 and R12 evidence updated; no scores changed",
@@ -187,11 +192,11 @@
       "trend": "up",
       "horizon": "FY27 – FY29",
       "owner": "Mining Services CEO",
-      "summary": "About ₹4,500–5,000 crore is being spent on the Bandha (Hindalco) and Subhadra/Angul (MCL) mine-developer contracts. Revenue starts only at first coal. Hindalco now expects first coal at Bandha in the second half of FY28 (October 2027 – March 2028); no newer first-coal date was found for Subhadra, where MCL was still obtaining land and approvals in August 2026.",
+      "summary": "About ₹4,500–5,000 crore is being spent on the Bandha (Hindalco) and Subhadra/Angul (MCL) mine-developer contracts. Revenue starts only at first coal. Hindalco now expects first coal at Bandha in the second half of FY28 (October 2027 – March 2028); no newer first-coal date was found for Subhadra, where MCL was still obtaining land and approvals in November 2026.",
       "evidence": [
-        "Evidence checked 28 Dec 2026; newest sources: Hindalco Q2 FY27 earnings call, 6 Nov 2026 (third-party transcript) for Bandha; MCL draft prospectus, 31 Aug 2026, for Subhadra.",
+        "Evidence checked 29 Dec 2026; newest sources: Hindalco Q2 FY27 earnings call, 6 Nov 2026 (third-party transcript) for Bandha; MCL final prospectus, 23 Nov 2026, for Subhadra.",
         "6 Nov 2026 (Hindalco earnings call): the managing director said the first box cut at Bandha is done, the stripping ratio is high, and first coal should come \"towards the second half of the next financial year\", i.e. H2 FY28. In August 2026 Hindalco had spoken of the middle of FY28. Business Standard (8 Nov 2026) reported mid-2027 for both Bandha and Chakla, which differs from the transcript.",
-        "31 Aug 2026 (MCL draft prospectus): Subhadra (25 Mt a year) is still an ongoing project where land and statutory approvals are being obtained in stages. Its permanent coal handling plant is expected only in FY2029-30. No first-coal date is given; coal can start before that plant, but moving large volumes may be harder without it.",
+        "23 Nov 2026 (MCL final prospectus; unchanged from the August draft): Subhadra (25 Mt a year) is still an ongoing project where land and statutory approvals are being obtained in stages. Its permanent coal handling plant is expected only in FY2029-30. No first-coal date is given; coal can start before that plant, but moving large volumes may be harder without it.",
         "MCL annual report FY2025-26: no land was taken into possession at Subhadra during the year; the groundwater clearance came on 19 Dec 2025.",
         "CRISIL (22 Jan 2026): capex of ₹4,500–5,000 cr over FY26–FY29 for ACML, SCML and BCMD; it then expected coal extraction at Bandha and Angul to start in late FY27 or early FY28, with both mines operational by FY28. Long gestation, approvals and milestones are monitorable.",
         "ICRA: greenfield coal projects of about ₹4,600 cr carry execution risk; debt to rise during capex.",
@@ -218,10 +223,10 @@
         "sr26",
         "hincall",
         "hinbs",
-        "mcldrhp",
+        "mclpros",
         "mclar26"
       ],
-      "asOf": "28 Dec 2026"
+      "asOf": "29 Dec 2026"
     },
     {
       "id": "R3",
@@ -727,6 +732,36 @@
   },
   "news": [
     {
+      "date": "2026-12-28",
+      "title": "Coal deliveries to power plants hit a one-day record of 2.778 Mt",
+      "source": "The Hans India/PTI",
+      "url": "https://www.thehansindia.com/business/coal-supply-to-power-plants-touches-single-day-record-high-at-277-mt-1156910",
+      "impact": "Low",
+      "effect": "mixed",
+      "risk": "R11",
+      "why": "Strong deliveries support demand for EMIL's coal customers, but power plant stocks have also risen to 27.2 Mt, which could slow new orders later."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Calcutta High Court rejects advance bail plea by a director of the Chinakuri mine operator, who has already been arrested",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/national/calcutta-hc-denies-bail-as-rescue-intensifies-at-chinakuri-blast-site",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R13",
+      "why": "The operator is not an EMIL company, but the case shows that directors of private mine operators can face personal criminal action after a serious accident."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Vodafone Idea adds 13 lakh active users in November, its best month in eight years",
+      "source": "Business Today",
+      "url": "https://businesstoday.in/markets/stocks/story/vodafone-idea-bharti-airtel-jio-platforms-shares-jefferies-shares-targets-post-november-subscriber-data-575854-2026-12-28",
+      "impact": "Low",
+      "effect": "positive",
+      "risk": "R5",
+      "why": "A steadier Vodafone Idea makes further calls on the Aditya Birla Group for money less likely; EMIL's own stake, held through IGH Holdings, is only 0.38%."
+    },
+    {
       "date": "2026-12-27",
       "title": "Contractors produce about two-thirds of Coal India's output, and over 80% at ECL and MCL",
       "source": "Business Standard",
@@ -1007,6 +1042,16 @@
       "why": "Sets the approval framework for coal mining and closure plans, which EMIL's coal projects and their mine owners will have to follow for new or revised plans."
     },
     {
+      "date": "2026-11-23",
+      "title": "MCL final prospectus: Subhadra mine still obtaining land and approvals; coal handling plant due in FY2029-30",
+      "source": "Mahanadi Coalfields",
+      "url": "https://www.mahanadicoal.in/ipo/MCL_Prospectus%20Filing%20Version%2024112026.pdf",
+      "impact": "Medium",
+      "effect": "negative",
+      "risk": "R2",
+      "why": "EMIL's subsidiary SCML is the mine developer at Subhadra, and MCL's latest document still gives no date for first coal."
+    },
+    {
       "date": "2026-11-10",
       "title": "Local report: 17-year-old dies in house collapse that the family blames on blasting at the Amelia-Bandha coal block",
       "source": "Lalluram",
@@ -1085,46 +1130,6 @@
       "effect": "negative",
       "risk": "R4",
       "why": "EMIL's 51%-owned jewellery arm keeps losing money and is raising more debt and CCDs."
-    },
-    {
-      "date": "2026-09-21",
-      "title": "Bandha coal block: villager in hospital after suicide attempt during tree felling; compensation dispute continues",
-      "source": "People's Update",
-      "url": "https://peoplesupdate.com/singrauli-coal-block-tree-cutting-displacement-villager-suicide-attempt-163453",
-      "impact": "Medium",
-      "effect": "negative",
-      "risk": "R7",
-      "why": "Shows the land and compensation conflict at EMIL's Bandha project is still live; a local leader warned of an agitation to stop mining, though no stoppage was reported."
-    },
-    {
-      "date": "2026-09-01",
-      "title": "India's coal import substitution reaches its limits; FY26 output 1.04 bn t",
-      "source": "S&P Global",
-      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/coal/090126-indias-coal-import-substitution-drive-reaches-its-engineering-limits",
-      "impact": "Low",
-      "effect": "neutral",
-      "risk": "R11",
-      "why": "Sets the demand backdrop for EMIL's coal mine-developer contracts."
-    },
-    {
-      "date": "2026-08-31",
-      "title": "MCL draft prospectus: Subhadra mine still obtaining land and approvals; coal handling plant due in FY2029-30",
-      "source": "Mahanadi Coalfields draft prospectus",
-      "url": "https://www.mahanadicoal.in/ipo/Mahanadi%20Coalfields%20Limited%20-%20Draft%20Red%20Herring%20Prospectus%2001092026.pdf",
-      "impact": "Medium",
-      "effect": "negative",
-      "risk": "R2",
-      "why": "EMIL's subsidiary SCML is the mine developer at Subhadra, so slow land, approvals or coal handling facilities could delay its revenue."
-    },
-    {
-      "date": "2026-08-23",
-      "title": "Local report: Bandha villagers allege forest clearing before compensation; a villager's death is also reported, link to the project unconfirmed",
-      "source": "Lalluram",
-      "url": "https://lalluram.com/bandha-coal-block-allegations-forest-clearing-and-spraying-of-chemicals-on-crops-prior-to-compensation/",
-      "impact": "Medium",
-      "effect": "negative",
-      "risk": "R7",
-      "why": "It shows the compensation dispute at Bandha, where EMIL is the mine developer, was already active in August; the paper names the company as \"Axel Mining\" (Hindi spelling), which probably means EMIL, and carries no company response."
     }
   ],
   "sources": {
@@ -1320,10 +1325,6 @@
       "Business Standard/PTI: mine safety and coal target, 26 Dec 2026",
       "https://www.business-standard.com/industry/news/safety-concerns-shadow-india-s-1-100-mt-coal-production-target-for-2027-126122600154_1.html"
     ],
-    "mcldrhp": [
-      "Mahanadi Coalfields draft prospectus, 31 Aug 2026",
-      "https://www.mahanadicoal.in/ipo/Mahanadi%20Coalfields%20Limited%20-%20Draft%20Red%20Herring%20Prospectus%2001092026.pdf"
-    ],
     "mclar26": [
       "Mahanadi Coalfields annual report FY2025-26",
       "https://www.mahanadicoal.in/Financial/MCL-%20Annual%20report-2025-26%2018092026.pdf"
@@ -1339,6 +1340,10 @@
     "chemfev": [
       "ChemAnalyst: ferro vanadium prices, Q3 2026",
       "https://www.chemanalyst.com/Pricing-data/ferro-vanadium-3078"
+    ],
+    "mclpros": [
+      "Mahanadi Coalfields final prospectus, 23 Nov 2026",
+      "https://www.mahanadicoal.in/ipo/MCL_Prospectus%20Filing%20Version%2024112026.pdf"
     ]
   }
 }
