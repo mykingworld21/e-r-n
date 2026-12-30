@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "updatedNote": "Daily refresh 29 Dec 2026: 4 news items added, R2 evidence updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-30",
+      "title": "No material new developments today; no scores changed",
+      "text": "No material new developments today. Added 4 news items. Two are new: the Chinakuri rescue has entered its 16th day, and MCL has brought in experts after ground sank near homes in the Talcher coalfield. Two are older items that earlier scans missed: protests that stopped coal transport from two MCL mines in Angul district (14 December), and Novelis's sale of two China units (15 November). No risk was changed. R2 (mine delays) stays 5 × 4 because neither MCL report names Subhadra, the mine EMIL's subsidiary is developing, and that score already assumes land and approval delays. R11 (coal policy) stays 3 × 3 because no Coal India order or change to an EMIL contract was found. No new rating action was found for EMIL, IGH Holdings or Novel Jewels, and no new incident was found at an EMIL site. Watching: whether MCL's land disputes or ground-safety checks reach Subhadra, and a first-coal date there (R2); official confirmation of the reported Coal India decision on private operators, and the Chinakuri probe report due early January (R11); the reported deaths near Bandha and Amelia (R7, R13); and NCLT Mumbai's order on the renewable transfer (R10)."
+    },
     {
       "date": "2026-12-29",
       "title": "R2 evidence updated; no scores changed",
@@ -732,6 +737,26 @@
   },
   "news": [
     {
+      "date": "2026-12-29",
+      "title": "Chinakuri rescue enters 16th day with about 20 workers still trapped; water slows the search",
+      "source": "The Siasat Daily/PTI",
+      "url": "https://www.siasat.com/bengal-mine-blast-rescue-enters-16th-day-20-feared-trapped-3610015/",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R11",
+      "why": "ECL, the customer for EMIL's RCML contract, has said it will review its private-operator contracts once rescue work ends, so a longer rescue keeps that uncertainty open."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "MCL brings in IIT (ISM) Dhanbad after ground sinks near homes in the Talcher coalfield",
+      "source": "PSU Watch",
+      "url": "https://psuwatch.com/newsupdates/dharmendra-pradhan-reviews-talcher-coalfield-pothole-incident-calls-for-long-term-safety-measures",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R2",
+      "why": "MCL is the owner of the Subhadra mine that EMIL's subsidiary is developing in the same district; Subhadra is not named, but closer safety scrutiny of the coalfield could slow local approvals."
+    },
+    {
       "date": "2026-12-28",
       "title": "Coal deliveries to power plants hit a one-day record of 2.778 Mt",
       "source": "The Hans India/PTI",
@@ -1022,6 +1047,16 @@
       "why": "Fresh capital for Aditya Birla Renewables, the company taking over EMIL's renewable business in exchange for shares, supports the value of the stake EMIL will receive."
     },
     {
+      "date": "2026-12-14",
+      "title": "Villagers' protests stop coal transport from MCL's Balaram and Hingula mines in Angul district",
+      "source": "UNI",
+      "url": "https://www.uniindia.com/east-india/agitation-odisha-coal-dispatch/277143",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R2",
+      "why": "These are not EMIL mines, but they show how local disputes, including rehabilitation demands, can halt MCL mines in the district where EMIL's subsidiary is developing Subhadra."
+    },
+    {
       "date": "2026-12-02",
       "title": "India's coal output rises 4.2% in November 2026; offtake up 9.3%",
       "source": "Indian Masterminds",
@@ -1050,6 +1085,16 @@
       "effect": "negative",
       "risk": "R2",
       "why": "EMIL's subsidiary SCML is the mine developer at Subhadra, and MCL's latest document still gives no date for first coal."
+    },
+    {
+      "date": "2026-11-15",
+      "title": "Hindalco's Novelis agrees to sell two China units for $265 million",
+      "source": "Aluminium Today",
+      "url": "https://aluminiumtoday.com/news/hindalco-to-sell-two-novelis-china-units-for-265-million",
+      "impact": "Low",
+      "effect": "neutral",
+      "risk": "R3",
+      "why": "Hindalco is one of EMIL's main holdings, but the units bring in only about 1% of Hindalco's sales, so the effect on the value of EMIL's stake should be small."
     },
     {
       "date": "2026-11-10",
@@ -1090,46 +1135,6 @@
       "effect": "negative",
       "risk": "R2",
       "why": "EMIL is the mine developer at Bandha, so later first coal means later revenue while interest on project debt keeps building."
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Villagers block mining company vehicles in Singrauli; THDC's Amelia mine and the Bandha block both named",
-      "source": "Lalluram",
-      "url": "https://lalluram.com/mp-singrauli-villagers-anger-against-coal-companies/",
-      "impact": "Medium",
-      "effect": "negative",
-      "risk": "R7",
-      "why": "EMIL is mine developer-operator at both sites, so road blockades over roads, power and water can interrupt coal movement and slow Bandha's start; the report does not say how long the blockade lasted."
-    },
-    {
-      "date": "2026-10-27",
-      "title": "Displaced villagers' sit-in disrupts work for a day at THDC's Amelia coal mine",
-      "source": "Navabharat",
-      "url": "https://navabharat.com/?p=607769",
-      "impact": "Medium",
-      "effect": "negative",
-      "risk": "R7",
-      "why": "EMIL's step-down subsidiary ACML runs this mine for THDC, so unresolved compensation claims (a village head says about 270 people) can interrupt an operating, income-earning contract."
-    },
-    {
-      "date": "2026-10-17",
-      "title": "NCLT Mumbai allows first motion for transfer of EMIL's renewable business to Aditya Birla Renewables",
-      "source": "LiveLaw",
-      "url": "https://www.livelawbiz.com/company-law/nclt/nclt-mumbai-allows-first-motion-transfer-of-essel-minings-renewable-energy-business-to-aditya-birla-renewables-555160",
-      "impact": "Medium",
-      "effect": "neutral",
-      "risk": "R10",
-      "why": "EMIL gets ~39.9 crore ABReL shares; scheme still needs final sanction."
-    },
-    {
-      "date": "2026-10-12",
-      "title": "ICRA reaffirms Novel Jewels at A (Stable), lifts limits to ₹5,950 cr; FY26 loss ₹387 cr",
-      "source": "ICRA",
-      "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/146254",
-      "impact": "High",
-      "effect": "negative",
-      "risk": "R4",
-      "why": "EMIL's 51%-owned jewellery arm keeps losing money and is raising more debt and CCDs."
     }
   ],
   "sources": {
