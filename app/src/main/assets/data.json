@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2026-12-30",
-  "updatedNote": "Daily refresh 30 Dec 2026: 4 news items added, no risks changed",
+  "updated": "2026-12-31",
+  "updatedNote": "Daily refresh 31 Dec 2026: 3 news items added, R5 figures updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2026-12-31",
+      "title": "R5 evidence updated; no scores changed",
+      "text": "No material new developments today. Added 3 news items, all from 30 December: Vodafone Idea shares fell below ₹10, Coal India's subsidiary BCCL reviewed its private-operator mines, and the government gave its forecast for captive and commercial coal supply. Update to R5: it valued the Vodafone Idea stake held by EMIL's subsidiary IGH Holdings at about ₹470 crore, using mid-December prices. At the 30 December price it is worth about ₹405 crore, and R5 now says so. R5 stays 3 × 2 because the fall of about ₹65 crore is small for EMIL and no guarantee or funding call on EMIL or IGH was found. R11 (coal policy) stays 3 × 3 because no official Coal India order or change to an EMIL contract was found. R2 (mine delays) stays 5 × 4: reports on the sinking ground at Talcher point to abandoned underground mines and do not name Subhadra, the mine EMIL's subsidiary is developing. No new rating action was found for EMIL, IGH Holdings or Novel Jewels, and no new incident was found at an EMIL site. Watching: completion of Vodafone Idea's bank loan and who gives the guarantees (R5); official confirmation of the reported Coal India decision on private operators, and the Chinakuri probe report due early January (R11); a first-coal date for Subhadra (R2); the reported deaths near Bandha and Amelia (R7, R13); and NCLT Mumbai's order on the renewable transfer (R10)."
+    },
     {
       "date": "2026-12-30",
       "title": "No material new developments today; no scores changed",
@@ -312,12 +317,14 @@
       "trend": "down",
       "horizon": "FY27 – FY32",
       "owner": "Board / Treasury",
-      "summary": "EMIL's direct exposure is small: its subsidiary IGH Holdings owns 0.38% of Vi (about 40.8 crore shares, roughly ₹470 crore at mid-Dec 2026 prices). The bigger risk is being asked to fund or guarantee Vi as the group backs its revival.",
+      "summary": "EMIL's direct exposure is small: its subsidiary IGH Holdings owns 0.38% of Vi (about 40.8 crore shares, roughly ₹405 crore at the 30 Dec 2026 share price). The bigger risk is being asked to fund or guarantee Vi as the group backs its revival.",
       "evidence": [
-        "Evidence checked 18 Dec 2026; newest source: Vi funding news 15 Dec 2026; shareholding at 31 Mar 2026.",
+        "Evidence checked 31 Dec 2026; newest sources: CNBC-TV18, 30 Dec 2026 (share price); Vi loan reports, 15 Dec 2026; shareholding at 31 Mar 2026.",
+        "30 Dec 2026: Vi shares fell below ₹10 for the first time since April and were at ₹9.97 at 3:30 PM, down about 5% on the day. At that price IGH's stake is worth about ₹405 cr (our calculation), down from about ₹470 cr in mid-December.",
         "Vi shareholding (31 Mar 2026): IGH Holdings 40,75,28,454 shares (0.38%). EMIL itself is not listed as a holder.",
         "Jun 2026: the Aditya Birla Group is putting ₹4,730 cr into Vi via warrants issued to Suryaja Investments (not an EMIL entity).",
         "Aug–Dec 2026: Vi's ~₹35,000 cr bank package needs promoter-group guarantees; which entities give them is not public. Vi lost ₹3,754 cr in the Jun 2026 quarter.",
+        "15 Dec 2026 (press): SBI has issued its sanction letter. Other lenders' approvals and the loan documents were still to come, with money expected in phases in January–March 2027. No report that the loan has been completed was found by 31 Dec 2026.",
         "Jan 2026: AGR dues frozen at ₹87,695 cr, payable from FY2031-32."
       ],
       "impact_text": "A full loss of the Vi stake would be small for EMIL, but a guarantee or a call for fresh money would sit next to EMIL's thin earnings.",
@@ -331,12 +338,15 @@
         "Vi bank funding drawdown"
       ],
       "sources": [
+        "viprice",
+        "viclose",
+        "viloan",
         "vishp",
         "viwarrant",
         "visbi",
         "viagr"
       ],
-      "asOf": "18 Dec 2026"
+      "asOf": "31 Dec 2026"
     },
     {
       "id": "R6",
@@ -737,6 +747,36 @@
   },
   "news": [
     {
+      "date": "2026-12-30",
+      "title": "Vodafone Idea shares fall below ₹10 for the first time since April",
+      "source": "CNBC-TV18 (via The Reader)",
+      "url": "https://thereader.ai/news/market/vodafone-idea-shares-fall-below-10-for-the-first-time-after-april-extend-losses-for-fourth-session-6b34d05a3cb02d5f1e98a3a8",
+      "impact": "Low",
+      "effect": "negative",
+      "risk": "R5",
+      "why": "The 0.38% stake held by EMIL's subsidiary IGH Holdings is now worth roughly ₹405 crore, about ₹65 crore less than at mid-December prices; this is small against EMIL's listed holdings of about ₹47,600 crore."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Another Coal India arm, BCCL, reviews its private-operator mines after the Chinakuri blast",
+      "source": "Indian PSU (via Infralog)",
+      "url": "https://www.infralog.in/in-a-first-after-chinakuri-mine-tragedy-bccl-cmd-reviews-mdo-and-revenue-sharing-projects-indian-psu/",
+      "impact": "Low",
+      "effect": "neutral",
+      "risk": "R11",
+      "why": "BCCL is not a known EMIL customer, but its review of safety and output at private-operator mines shows that closer checks are spreading beyond ECL; no contract change was reported."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Government expects captive and commercial coal mines to supply 360 Mt a year by FY2030-31",
+      "source": "Daily Prabhat/ANI",
+      "url": "https://www.dailyprabhat.com/supply-from-captive-commercial-coal-mines-projected-to-hit-360-mt-by-fy-2030-31-govt/",
+      "impact": "Low",
+      "effect": "mixed",
+      "risk": "R11",
+      "why": "More captive and commercial mines could mean more contract work like EMIL's Bandha project for Hindalco, but they also compete with Coal India, whose subsidiaries ECL and MCL are EMIL customers."
+    },
+    {
       "date": "2026-12-29",
       "title": "Chinakuri rescue enters 16th day with about 20 workers still trapped; water slows the search",
       "source": "The Siasat Daily/PTI",
@@ -1105,36 +1145,6 @@
       "effect": "negative",
       "risk": "R7",
       "why": "EMIL's units develop both the Bandha and Amelia mines; if investigators confirm the claim it could bring legal action or limits on blasting, but only one outlet has reported it and it carries no company response."
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Coal Ministry approves the revised mining and closure plans for THDC's Amelia mine at 5.6 Mt a year",
-      "source": "Industrial Punch",
-      "url": "https://www.industrialpunch.com/cmpdi-amelia-coal-mine-plan/",
-      "impact": "Low",
-      "effect": "positive",
-      "risk": "R6",
-      "why": "EMIL's subsidiary ACML runs the Amelia mine for THDC, so an approved plan supports a mine that already earns income for EMIL."
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Hindalco posts record Q2 FY27 profit of ₹7,533 cr; Novelis Oswego normalised",
-      "source": "DSIJ",
-      "url": "https://insights.dsij.in/dsijarticledetail/hindalco-posts-record-q2-fy27-profit-as-india-business-and-novelis-recovery-lift-earnings-60345",
-      "impact": "Medium",
-      "effect": "positive",
-      "risk": "R3",
-      "why": "Hindalco is EMIL's largest holding; stronger results support the value backing EMIL's credit."
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Hindalco's managing director says first coal at Bandha should come in the second half of FY28",
-      "source": "Hindalco Q2 FY27 earnings call (transcript, StockAnalysis)",
-      "url": "https://stockanalysis.com/quote/bom/500440/transcripts/707954-q2-26-27/",
-      "impact": "Medium",
-      "effect": "negative",
-      "risk": "R2",
-      "why": "EMIL is the mine developer at Bandha, so later first coal means later revenue while interest on project debt keeps building."
     }
   ],
   "sources": {
@@ -1349,6 +1359,18 @@
     "mclpros": [
       "Mahanadi Coalfields final prospectus, 23 Nov 2026",
       "https://www.mahanadicoal.in/ipo/MCL_Prospectus%20Filing%20Version%2024112026.pdf"
+    ],
+    "viprice": [
+      "CNBC-TV18 (via The Reader): Vodafone Idea below ₹10, 30 Dec 2026",
+      "https://thereader.ai/news/market/vodafone-idea-shares-fall-below-10-for-the-first-time-after-april-extend-losses-for-fourth-session-6b34d05a3cb02d5f1e98a3a8"
+    ],
+    "viclose": [
+      "HDFC Sky: most active stocks, 3:30 PM, 30 Dec 2026",
+      "https://hdfcsky.com/news/most-active-stocks-december-30-2026-at-3-30-pm"
+    ],
+    "viloan": [
+      "Hello Banker: SBI sanction for Vodafone Idea, 15 Dec 2026",
+      "https://hellobanker.in/sbi-sanctions-rs-35000-crore-loan-to-vodafone-idea-vi/"
     ]
   }
 }
