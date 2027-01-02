@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "company": "Essel Mining & Industries Limited (EMIL)",
-  "updated": "2027-01-01",
-  "updatedNote": "Daily refresh 1 Jan 2027: 3 news items added, R5 evidence corrected, no scores changed",
+  "updated": "2027-01-02",
+  "updatedNote": "Daily refresh 2 Jan 2027: 3 news items added, R11 coal figures updated, no scores changed",
   "headline": "EMIL is a thin-earning holding and coal-services company carrying a large build-out. Interest cover is below 1x, its new coal mines carry land and clearance risk, the jewellery venture still burns cash, and its credit strength rests on group share values and Aditya Birla Group support. The four critical risks (R1, R2, R4, R7) need board attention now.",
   "kpis": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "whatsnew": [
+    {
+      "date": "2027-01-02",
+      "title": "R11 coal figures updated; no scores changed",
+      "text": "No material new developments today. Added 3 news items, all from 1 January: India's coal output rose 9.5% in December, Coal India's output rose 8.6% with growth at EMIL's customers ECL and MCL, and pumping resumed at the Chinakuri mine. Update to R11 (coal policy): the December output figures replace the November ones. R11 stays 3 × 3 because higher output helps volumes, but ECL's review of its private-operator contracts is still to come and no Coal India order or change to an EMIL contract was found. No other risk was changed: no new rating action was found for EMIL, IGH Holdings or Novel Jewels, and no new incident was found at an EMIL site. Watching: official confirmation of the reported Coal India decision on private operators, and the Chinakuri probe report due early January (R11); which companies guarantee Vodafone Idea's loan (R5); a first-coal date for Subhadra (R2); the reported deaths near Bandha and Amelia (R7, R13); and NCLT Mumbai's order on the renewable transfer, still awaited in a 30 December report (R10)."
+    },
     {
       "date": "2027-01-01",
       "title": "R5 evidence corrected; no scores changed",
@@ -569,15 +574,15 @@
       "trend": "down",
       "horizon": "FY27 – FY30",
       "owner": "Strategy",
-      "summary": "MDO volumes depend on coal owners' output plans. Output has picked up again (Nov 2026 up 4.2%), but new approval rules, state levies and the long-term shift to non-fossil power remain. After the December 2026 Chinakuri blast, ECL, the customer for EMIL's RCML contract, says it will review its mine developer-operator (MDO) arrangements. Press reports, not officially confirmed, say Coal India's board wants administrative control back from private operators.",
+      "summary": "MDO volumes depend on coal owners' output plans. Output has picked up again (Dec 2026 up 9.5%), but new approval rules, state levies and the long-term shift to non-fossil power remain. After the December 2026 Chinakuri blast, ECL, the customer for EMIL's RCML contract, says it will review its mine developer-operator (MDO) arrangements. Press reports, not officially confirmed, say Coal India's board wants administrative control back from private operators.",
       "evidence": [
-        "Evidence checked 28 Dec 2026; newest source: Business Standard, 27 Dec 2026 (press; no official Coal India order found).",
+        "Evidence checked 2 Jan 2027; newest source: Coal Ministry figures via IANS, 1 Jan 2027 (provisional). No official Coal India order on private operators found.",
+        "1 Jan 2027 (Coal Ministry, provisional, via IANS): December 2026 output was 111.22 Mt (+9.48%) and dispatch 104.95 Mt (+16.46%); April–December output was 748.80 Mt (+3.81%). Coal India figures for December: ECL 6 Mt (5.2 Mt a year earlier) and MCL 24.6 Mt (21.9 Mt).",
         "27 Dec 2026 (Business Standard): contractors produced 67% of Coal India's FY26 output, including 82.9% at ECL and 82.2% at MCL, both EMIL customers. This covers all contract mining, not only MDO mines. It shows how hard a quick return to in-house mining would be. No contract change was reported.",
         "26 Dec 2026 (PTI): the Coal Producers Association chairman said Coal India subsidiaries' tenders for reopening old mines made the private operator supply the manpower, while the mine safety regulator (DGMS) has directed that this duty stays with the mine owner. No change to any contract was reported.",
         "25 Dec 2026 (The Wire): the Coal Ministry's inquiry committee has not been asked to examine the Chinakuri contract or the revenue-sharing model, so its report may not settle the future of private operator contracts.",
         "23 Dec 2026 (The Wire, citing The Statesman): Coal India's board has decided to take back administrative control from private operators. Unconfirmed: both reports trace to one newspaper, and no official order, date or list of mines was found.",
         "20 Dec 2026 (Business Standard/Reuters): ECL's chairman said it will review its MDO arrangements once rescue work at Chinakuri ends, taking the Coal Ministry's inquiry into account. ECL is also seeking to suspend the contract of the Chinakuri operator, which is not an EMIL company. No change to any EMIL contract has been reported.",
-        "Ministry of Coal data (2 Dec 2026): Nov 2026 output 96.59 Mt (+4.2%), offtake 94.10 Mt (+9.3%); Apr–Nov 2026 output 636.47 Mt (+2.7%).",
         "S&P Global (1 Sep 2026): FY26 output 1.04 bn t, 0.6% below FY25; imports down as domestic coal substitutes.",
         "Coal India said state levies added ~₹7,000 cr to FY26 costs (Aug 2026)."
       ],
@@ -591,7 +596,8 @@
         "Policy changes affecting MDOs"
       ],
       "sources": [
-        "coalnov",
+        "coaldec",
+        "cildec",
         "spcoal",
         "eclreview",
         "wiremdo",
@@ -599,7 +605,7 @@
         "ptisafety",
         "bscontract"
       ],
-      "asOf": "28 Dec 2026"
+      "asOf": "2 Jan 2027"
     },
     {
       "id": "R12",
@@ -754,6 +760,36 @@
     ]
   },
   "news": [
+    {
+      "date": "2027-01-01",
+      "title": "India's coal output rises 9.5% in December to 111 Mt; dispatch up 16.5%",
+      "source": "Social News XYZ/IANS",
+      "url": "https://www.socialnews.xyz/2027/01/01/indias-coal-output-rises-9-48-per-cent-in-december/",
+      "impact": "Low",
+      "effect": "positive",
+      "risk": "R11",
+      "why": "Stronger coal output and dispatch support the volumes that EMIL's coal contract fees depend on, but one month does not settle the contract questions raised after the Chinakuri blast."
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Coal India output up 8.6% in December; EMIL customers ECL and MCL both grow",
+      "source": "The Hans India",
+      "url": "https://www.thehansindia.com/business/coal-indias-production-rises-86-pc-in-december-offtake-jumps-161-pc-1158332",
+      "impact": "Low",
+      "effect": "positive",
+      "risk": "R11",
+      "why": "ECL produced 6 Mt (5.2 Mt a year earlier) and MCL 24.6 Mt (21.9 Mt), a sign that two of EMIL's main coal customers are still raising output."
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Pumping resumes at the Chinakuri mine; recovery of missing workers expected to take at least two more days",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/amp/india-news/chinakuri-dewatering-resumes-meghalaya-panel-orders-probe-into-deaths-127010100954_1.html",
+      "impact": "Low",
+      "effect": "neutral",
+      "risk": "R11",
+      "why": "ECL has said it will review its private-operator contracts, which could include EMIL's RCML, once the rescue work at this mine (not run by EMIL) is over."
+    },
     {
       "date": "2026-12-31",
       "title": "Hindalco shares rise about 3.9% as a US copper tariff lifts metal stocks",
@@ -1123,36 +1159,6 @@
       "effect": "positive",
       "risk": "R10",
       "why": "Fresh capital for Aditya Birla Renewables, the company taking over EMIL's renewable business in exchange for shares, supports the value of the stake EMIL will receive."
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Villagers' protests stop coal transport from MCL's Balaram and Hingula mines in Angul district",
-      "source": "UNI",
-      "url": "https://www.uniindia.com/east-india/agitation-odisha-coal-dispatch/277143",
-      "impact": "Low",
-      "effect": "negative",
-      "risk": "R2",
-      "why": "These are not EMIL mines, but they show how local disputes, including rehabilitation demands, can halt MCL mines in the district where EMIL's subsidiary is developing Subhadra."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "India's coal output rises 4.2% in November 2026; offtake up 9.3%",
-      "source": "Indian Masterminds",
-      "url": "https://indianmasterminds.com/news/india-coal-production-offtake-growth-november-2026-255105/",
-      "impact": "Low",
-      "effect": "positive",
-      "risk": "R11",
-      "why": "Stronger coal demand supports volumes at EMIL's mine-developer contracts."
-    },
-    {
-      "date": "2026-11-25",
-      "title": "New Coal Ministry rules on mining plans and mine closure plans take effect on 20 December 2026",
-      "source": "Powerline",
-      "url": "https://powerline.net.in/news/ministry-of-coal-revises-guidelines-for-mining-and-mine-closure-plans-12839493",
-      "impact": "Low",
-      "effect": "neutral",
-      "risk": "R11",
-      "why": "Sets the approval framework for coal mining and closure plans, which EMIL's coal projects and their mine owners will have to follow for new or revised plans."
     }
   ],
   "sources": {
@@ -1251,10 +1257,6 @@
     "lcwbunder": [
       "Land Conflict Watch: Buxwaha diamond project (updated 2 Jun 2026)",
       "https://www.landconflictwatch.org/conflicts/diamond-mining-project-in-mp-s-buxwaha-violates-environmental-laws-threatens-forests-biodiversity"
-    ],
-    "coalnov": [
-      "Indian Masterminds: India coal output Nov 2026 (2 Dec 2026)",
-      "https://indianmasterminds.com/news/india-coal-production-offtake-growth-november-2026-255105/"
     ],
     "scheme": [
       "ScanX: EMIL renewable slump sale scheme details",
@@ -1387,6 +1389,14 @@
     "viq2": [
       "Business Standard: Vodafone Idea Q2 FY27 results, 12 Nov 2026",
       "https://www.business-standard.com/amp/companies/quarterly-results/vodafone-idea-q2-loss-widens-to-5-975-crore-despite-higher-arpu-revenue-126111201639_1.html"
+    ],
+    "coaldec": [
+      "IANS via Social News XYZ: India coal output Dec 2026 (1 Jan 2027)",
+      "https://www.socialnews.xyz/2027/01/01/indias-coal-output-rises-9-48-per-cent-in-december/"
+    ],
+    "cildec": [
+      "The Hans India: Coal India December output by subsidiary, 1 Jan 2027",
+      "https://www.thehansindia.com/business/coal-indias-production-rises-86-pc-in-december-offtake-jumps-161-pc-1158332"
     ]
   }
 }
